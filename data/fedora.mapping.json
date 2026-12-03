@@ -256,9 +256,19 @@
     {
       "id": "dep:generic/libsodium",
       "description": "The Sodium crypto library",
-      "specs": "libsodium",
+      "specs": {
+        "build": [],
+        "host": [
+          "libsodium",
+          "libsodium-devel"
+        ],
+        "run": [
+          "libsodium"
+        ]
+      },
       "urls": {
-        "packages.fedoraproject.org": "https://packages.fedoraproject.org/pkgs/libsodium/libsodium/"
+        "packages.fedoraproject.org (libsodium)": "https://packages.fedoraproject.org/pkgs/libsodium/libsodium/",
+        "packages.fedoraproject.org (libsodium-devel)": "https://packages.fedoraproject.org/pkgs/libsodium/libsodium-devel/"
       }
     },
     {
