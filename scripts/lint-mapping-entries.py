@@ -10,7 +10,7 @@ CANONICAL_IDs = {
     item["id"]
     for item in REGISTRY["definitions"]
     if not item.get("provides")
-    or all(item.startswith("dep:virtual/") for item in item.get("provides"))
+    or all(item.startswith("pkg:virtual/") for item in item.get("provides"))
 }
 
 exit_code = 0

@@ -1,11 +1,11 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/main/schemas/external-mapping.schema.json",
+  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/external-mapping.schema.json",
   "schema_version": 1,
   "name": "Spack",
   "description": "Mapping for the Spack ecosystem",
   "mappings": [
     {
-      "id": "dep:generic/arrow",
+      "id": "pkg:generic/arrow",
       "description": "A cross-language development platform for in-memory data. This package contains the C++ bindings.",
       "specs": "arrow",
       "urls": {
@@ -13,7 +13,7 @@
       }
     },
     {
-      "id": "dep:generic/clang",
+      "id": "pkg:generic/clang",
       "description": "LLVM C/C++/Objective-C compiler frontend",
       "specs": [
         "llvm",
@@ -24,7 +24,7 @@
       }
     },
     {
-      "id": "dep:generic/cmake",
+      "id": "pkg:generic/cmake",
       "description": "A cross-platform, open-source build system. CMake is a family of tools designed to build, test and package software.",
       "specs": "cmake",
       "urls": {
@@ -32,7 +32,7 @@
       }
     },
     {
-      "id": "dep:generic/freetype",
+      "id": "pkg:generic/freetype",
       "description": "FreeType is a freely available software library to render fonts. It is written in C, designed to be small, efficient, highly customizable, and portable while capable of producing high-quality output (glyph images) of most vector and bitmap font formats.",
       "specs": "freetype",
       "urls": {
@@ -40,7 +40,7 @@
       }
     },
     {
-      "id": "dep:generic/git",
+      "id": "pkg:generic/git",
       "description": "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.",
       "specs": "git",
       "urls": {
@@ -48,7 +48,7 @@
       }
     },
     {
-      "id": "dep:generic/gmp",
+      "id": "pkg:generic/gmp",
       "description": "GMP is a free library for arbitrary precision arithmetic, operating on signed integers, rational numbers, and floating-point numbers.",
       "specs": "gmp",
       "urls": {
@@ -56,7 +56,7 @@
       }
     },
     {
-      "id": "dep:generic/lcms2",
+      "id": "pkg:generic/lcms2",
       "description": "Little cms is a color management library. Implements fast transforms between ICC profiles. It is focused on speed, and is portable across several platforms (MIT license).",
       "specs": "lcms",
       "urls": {
@@ -64,7 +64,7 @@
       }
     },
     {
-      "id": "dep:generic/libavif",
+      "id": "pkg:generic/libavif",
       "description": "Library for encoding and decoding .avif files.",
       "specs": "libavif",
       "urls": {
@@ -72,7 +72,7 @@
       }
     },
     {
-      "id": "dep:generic/libffi",
+      "id": "pkg:generic/libffi",
       "description": "The libffi library provides a portable, high level programming interface to various calling conventions. This allows a programmer to call any function specified by a call interface description at run time.",
       "specs": "libffi",
       "urls": {
@@ -80,7 +80,7 @@
       }
     },
     {
-      "id": "dep:generic/libimagequant",
+      "id": "pkg:generic/libimagequant",
       "description": "Not Small, portable C library for high-quality conversion of RGBA images to 8-bit indexed-color (palette) images.",
       "specs": "libimagequant",
       "urls": {
@@ -88,7 +88,7 @@
       }
     },
     {
-      "id": "dep:generic/libjpeg",
+      "id": "pkg:generic/libjpeg",
       "description": "libjpeg is a widely used free library with functions for handling the JPEG image data format. It implements a JPEG codec (encoding and decoding) alongside various utilities for handling JPEG data.",
       "specs": "libjpeg",
       "urls": {
@@ -96,7 +96,7 @@
       }
     },
     {
-      "id": "dep:generic/libjpeg",
+      "id": "pkg:generic/libjpeg",
       "description": "libjpeg-turbo is a fork of the original IJG libjpeg which uses SIMD to accelerate baseline JPEG compression and decompression. libjpeg is a library that implements JPEG image encoding, decoding and transcoding.",
       "specs": "libjpeg-turbo",
       "urls": {
@@ -104,7 +104,7 @@
       }
     },
     {
-      "id": "dep:generic/libpq",
+      "id": "pkg:generic/libpq",
       "description": "PostgreSQL is a powerful, open source object-relational database system. It has more than 15 years of active development and a proven architecture that has earned it a strong reputation for reliability, data integrity, and correctness.",
       "specs": "postgresql",
       "urls": {
@@ -112,7 +112,7 @@
       }
     },
     {
-      "id": "dep:generic/libraqm",
+      "id": "pkg:generic/libraqm",
       "description": "Raqm provides a convenient API for the logic of complex text layout.",
       "specs": "libraqm",
       "urls": {
@@ -120,7 +120,7 @@
       }
     },
     {
-      "id": "dep:generic/libsodium",
+      "id": "pkg:generic/libsodium",
       "description": "Sodium is a modern, easy-to-use software library for encryption, decryption, signatures, password hashing and more.",
       "specs": "libsodium",
       "urls": {
@@ -128,7 +128,7 @@
       }
     },
     {
-      "id": "dep:generic/libtiff",
+      "id": "pkg:generic/libtiff",
       "description": "LibTIFF - Tag Image File Format (TIFF) Library and Utilities.",
       "specs": "libtiff",
       "urls": {
@@ -136,7 +136,7 @@
       }
     },
     {
-      "id": "dep:generic/libwebp",
+      "id": "pkg:generic/libwebp",
       "description": "WebP is a modern image format that provides superior lossless and lossy compression for images on the web. Using WebP, webmasters and web developers can create smaller, richer images that make the web faster.",
       "specs": "libwebp",
       "urls": {
@@ -144,7 +144,7 @@
       }
     },
     {
-      "id": "dep:generic/libxcb",
+      "id": "pkg:generic/libxcb",
       "description": "The X protocol C-language Binding (XCB) is a replacement for Xlib featuring a small footprint, latency hiding, direct access to the protocol, improved threading support, and extensibility.",
       "specs": "libxcb",
       "urls": {
@@ -152,7 +152,7 @@
       }
     },
     {
-      "id": "dep:generic/libxml2",
+      "id": "pkg:generic/libxml2",
       "description": "Libxml2 is the XML C parser and toolkit developed for the Gnome project (but usable outside of the Gnome platform), it is free software available under the MIT License.",
       "specs": "libxml2",
       "urls": {
@@ -160,7 +160,7 @@
       }
     },
     {
-      "id": "dep:generic/libxslt",
+      "id": "pkg:generic/libxslt",
       "description": "Libxslt is the XSLT C library developed for the GNOME project. XSLT itself is a an XML language to define transformation for XML. Libxslt is based on libxml2 the XML C library developed for the GNOME project. It also implements most of the EXSLT set of processor-portable extensions functions and some of Saxon's evaluate and expressions extensions.",
       "specs": "libxslt",
       "urls": {
@@ -168,7 +168,7 @@
       }
     },
     {
-      "id": "dep:generic/libyaml",
+      "id": "pkg:generic/libyaml",
       "description": "A C library for parsing and emitting YAML.",
       "specs": "libyaml",
       "urls": {
@@ -176,7 +176,7 @@
       }
     },
     {
-      "id": "dep:generic/llvm",
+      "id": "pkg:generic/llvm",
       "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
       "specs": "llvm",
       "urls": {
@@ -184,7 +184,7 @@
       }
     },
     {
-      "id": "dep:generic/make",
+      "id": "pkg:generic/make",
       "description": "GNU Make is a tool which controls the generation of executables and other non-source files of a program from the program's source files",
       "specs": "gmake",
       "urls": {
@@ -192,7 +192,7 @@
       }
     },
     {
-      "id": "dep:generic/ninja",
+      "id": "pkg:generic/ninja",
       "description": "Ninja is a small build system with a focus on speed. It differs from other build systems in two major respects: it is designed to have its input files generated by a higher-level build system, and it is designed to run builds as fast as possible.",
       "specs": "ninja",
       "urls": {
@@ -200,7 +200,7 @@
       }
     },
     {
-      "id": "dep:generic/openblas",
+      "id": "pkg:generic/openblas",
       "description": "OpenBLAS: An optimized BLAS library",
       "specs": "openblas",
       "urls": {
@@ -208,7 +208,7 @@
       }
     },
     {
-      "id": "dep:generic/openjpeg",
+      "id": "pkg:generic/openjpeg",
       "description": "OpenJPEG is an open-source JPEG 2000 codec written in C language. It has been developed in order to promote the use of JPEG 2000, a still-image compression standard from the Joint Photographic Experts Group (JPEG). Since April 2015, it is officially recognized by ISO/IEC and ITU-T as a JPEG 2000 Reference Software.",
       "specs": "openjpeg",
       "urls": {
@@ -216,7 +216,7 @@
       }
     },
     {
-      "id": "dep:generic/openssl",
+      "id": "pkg:generic/openssl",
       "description": "OpenSSL is an open source project that provides a robust, commercial- grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library.",
       "specs": "openssl",
       "urls": {
@@ -224,7 +224,7 @@
       }
     },
     {
-      "id": "dep:generic/patch",
+      "id": "pkg:generic/patch",
       "description": "Patch takes a patch file containing a difference listing produced by the diff program and applies those differences to one or more original files, producing patched versions.",
       "specs": "patch",
       "urls": {
@@ -232,7 +232,7 @@
       }
     },
     {
-      "id": "dep:generic/pkg-config",
+      "id": "pkg:generic/pkg-config",
       "description": "pkgconf is a program which helps to configure compiler and linker flags for development frameworks. It is similar to pkg-config from freedesktop.org, providing additional functionality while also maintaining compatibility.",
       "specs": "pkgconf",
       "urls": {
@@ -240,7 +240,7 @@
       }
     },
     {
-      "id": "dep:generic/pkg-config",
+      "id": "pkg:generic/pkg-config",
       "description": "pkg-config is a helper tool used when compiling applications and libraries",
       "specs": "pkg-config",
       "urls": {
@@ -248,7 +248,7 @@
       }
     },
     {
-      "id": "dep:generic/python",
+      "id": "pkg:generic/python",
       "description": "The Python programming language.",
       "specs": "python",
       "urls": {
@@ -256,7 +256,7 @@
       }
     },
     {
-      "id": "dep:generic/tk",
+      "id": "pkg:generic/tk",
       "description": "Tk is a graphical user interface toolkit that takes developing desktop applications to a higher level than conventional approaches. Tk is the standard GUI not only for Tcl, but for many other dynamic languages, and can produce rich, native applications that run unchanged across Windows, Mac OS X, Linux and more.",
       "specs": "tk",
       "urls": {
@@ -264,7 +264,7 @@
       }
     },
     {
-      "id": "dep:generic/zlib",
+      "id": "pkg:generic/zlib",
       "description": "A free, general-purpose, legally unencumbered lossless data-compression library.",
       "specs": "zlib",
       "urls": {
@@ -272,7 +272,7 @@
       }
     },
     {
-      "id": "dep:github/Reference-LAPACK/lapack",
+      "id": "pkg:github/reference-lapack/lapack",
       "description": "LAPACK version 3.X is a comprehensive FORTRAN library that does linear algebra operations including matrix inversions, least squared solutions to linear sets of equations, eigenvector analysis, singular value decomposition, etc. It is a very comprehensive and reputable package that has found extensive use in the scientific community.",
       "specs": "netlib-lapack",
       "urls": {
@@ -280,7 +280,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/c",
+      "id": "pkg:virtual/compiler/c",
       "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, and Go, as well as libraries for these languages.",
       "specs": "gcc",
       "urls": {
@@ -288,19 +288,19 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/c-sharp",
+      "id": "pkg:virtual/compiler/c-sharp",
       "description": "Compiler for the C# language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/cuda",
+      "id": "pkg:virtual/compiler/cuda",
       "description": "Compiler for the CUDA language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cxx",
       "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, and Go, as well as libraries for these languages.",
       "specs": "gcc",
       "urls": {
@@ -308,7 +308,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cxx",
       "description": "Intel oneAPI Compilers. Includes: icx, icpx, ifx, and ifort. Releases before 2024.0 include icc/icpc LICENSE INFORMATION: By downloading and using this software, you agree to the terms and conditions of the software license agreements at https://intel.ly/393CijO.",
       "specs": "intel-oneapi-compilers",
       "urls": {
@@ -316,7 +316,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/fortran",
+      "id": "pkg:virtual/compiler/fortran",
       "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, and Go, as well as libraries for these languages.",
       "specs": "gcc",
       "urls": {
@@ -324,7 +324,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/fortran",
+      "id": "pkg:virtual/compiler/fortran",
       "description": "Intel oneAPI Compilers. Includes: icx, icpx, ifx, and ifort. Releases before 2024.0 include icc/icpc LICENSE INFORMATION: By downloading and using this software, you agree to the terms and conditions of the software license agreements at https://intel.ly/393CijO.",
       "specs": "intel-oneapi-compilers",
       "urls": {
@@ -332,7 +332,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/fortran",
+      "id": "pkg:virtual/compiler/fortran",
       "description": "Relies on intel-oneapi-compilers to install the compilers, and configures modules for icc/icpc/ifort. LICENSE INFORMATION: By downloading and using this software, you agree to the terms and conditions of the software license agreements at https://intel.ly/393CijO.",
       "specs": "intel-oneapi-compilers-classic",
       "urls": {
@@ -340,7 +340,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/fortran",
+      "id": "pkg:virtual/compiler/fortran",
       "description": "Modern interactive LLVM-based Fortran compiler",
       "specs": "lfortran",
       "urls": {
@@ -348,37 +348,37 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/go",
+      "id": "pkg:virtual/compiler/go",
       "description": "Compiler for the Go language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/javascript",
+      "id": "pkg:virtual/compiler/javascript",
       "description": "Compiler for the JavaScript language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/obj-c",
+      "id": "pkg:virtual/compiler/obj-c",
       "description": "Compiler for the Objective C language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/obj-cxx",
+      "id": "pkg:virtual/compiler/obj-cxx",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/ocaml",
+      "id": "pkg:virtual/compiler/ocaml",
       "description": "Compiler for the OCaml language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/rust",
+      "id": "pkg:virtual/compiler/rust",
       "description": "The Rust programming language toolchain.",
       "specs": "rust",
       "urls": {
@@ -386,25 +386,25 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/swift",
+      "id": "pkg:virtual/compiler/swift",
       "description": "Compiler for the Swift language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/typescript",
+      "id": "pkg:virtual/compiler/typescript",
       "description": "Compiler for the TypeScript language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/zig",
+      "id": "pkg:virtual/compiler/zig",
       "description": "Compiler for the Zig language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/interface/blas",
+      "id": "pkg:virtual/interface/blas",
       "description": "The BLAS (Basic Linear Algebra Subprograms) are routines that provide standard building blocks for performing basic vector and matrix operations.",
       "specs": "cblas",
       "urls": {
@@ -412,7 +412,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/blas",
+      "id": "pkg:virtual/interface/blas",
       "description": "Radeon Open Compute BLAS library",
       "specs": "rocblas",
       "urls": {
@@ -420,7 +420,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/blas",
+      "id": "pkg:virtual/interface/blas",
       "description": "OpenBLAS: An optimized BLAS library",
       "specs": "openblas",
       "urls": {
@@ -428,7 +428,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/blas",
+      "id": "pkg:virtual/interface/blas",
       "description": "NVPL BLAS (NVIDIA Performance Libraries BLAS) is part of NVIDIA Performance Libraries that provides standard Fortran 77 BLAS APIs as well as C (CBLAS)",
       "specs": "nvpl-blas",
       "urls": {
@@ -436,7 +436,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/blas",
+      "id": "pkg:virtual/interface/blas",
       "description": "A BLAS and LAPACK wrapper library with runtime exchangeable backends",
       "specs": "flexiblas",
       "urls": {
@@ -444,7 +444,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/blas",
+      "id": "pkg:virtual/interface/blas",
       "description": "CLBlast is a modern, lightweight, performant and tunable OpenCL BLAS library written in C++11. It is designed to leverage the full performance potential of a wide variety of OpenCL devices from different vendors, including desktop and laptop GPUs, embedded GPUs, and other accelerators. CLBlast implements BLAS routines: basic linear algebra subprograms operating on vectors and matrices.",
       "specs": "clblast",
       "urls": {
@@ -452,7 +452,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/blas",
+      "id": "pkg:virtual/interface/blas",
       "description": "Lightweight but flexible shim designed to rectify the incompatibilities between the Accelerate/vecLib BLAS and LAPACK libraries shipped with macOS and FORTRAN code compiled with modern compilers such as GNU Fortran.",
       "specs": "veclibfort",
       "urls": {
@@ -460,7 +460,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/lapack",
+      "id": "pkg:virtual/interface/lapack",
       "description": "Lightweight but flexible shim designed to rectify the incompatibilities between the Accelerate/vecLib BLAS and LAPACK libraries shipped with macOS and FORTRAN code compiled with modern compilers such as GNU Fortran.",
       "specs": "veclibfort",
       "urls": {
@@ -468,7 +468,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/lapack",
+      "id": "pkg:virtual/interface/lapack",
       "description": "LAPACK version 3.X is a comprehensive FORTRAN library that does linear algebra operations including matrix inversions, least squared solutions to linear sets of equations, eigenvector analysis, singular value decomposition, etc. It is a very comprehensive and reputable package that has found extensive use in the scientific community.",
       "specs": "netlib-lapack",
       "urls": {
@@ -476,7 +476,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/lapack",
+      "id": "pkg:virtual/interface/lapack",
       "description": "OpenBLAS: An optimized BLAS library",
       "specs": "openblas",
       "urls": {
@@ -484,7 +484,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/lapack",
+      "id": "pkg:virtual/interface/lapack",
       "description": "CLAPACK is a f2c'ed version of LAPACK. The CLAPACK library was built using a Fortran to C conversion utility called f2c. The entire Fortran 77 LAPACK library is run through f2c to obtain C code, and then modified to improve readability. CLAPACK's goal is to provide LAPACK for someone who does not have access to a Fortran compiler.",
       "specs": "clapack",
       "urls": {
@@ -492,13 +492,13 @@
       }
     },
     {
-      "id": "dep:virtual/interface/mpi",
+      "id": "pkg:virtual/interface/mpi",
       "description": "Message Passing Interface",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/interface/openmp",
+      "id": "pkg:virtual/interface/openmp",
       "description": "OpenMP MultiProcessing",
       "specs": [],
       "urls": {}

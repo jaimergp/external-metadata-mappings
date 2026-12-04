@@ -87,10 +87,10 @@ if not getattr(st.session_state, "initialized", False):
 
 with st.sidebar:
     st.write("# External mappings browser")
-    available_dep_urls = list(REGISTRY.iter_unique_ids())
-    dep_url = st.selectbox(
-        f"Identifier ({len(available_dep_urls)} available)",
-        options=available_dep_urls,
+    available_purls = list(REGISTRY.iter_unique_ids())
+    purl = st.selectbox(
+        f"Identifier ({len(available_purls)} available)",
+        options=available_purls,
         index=None,
         key="id",
         placeholder="Choose a package",
@@ -99,9 +99,9 @@ with st.sidebar:
         [
             eco
             for eco in ecosystems()
-            if list(mapping_for(eco).iter_by_id(dep_url, only_mapped=True))
+            if list(mapping_for(eco).iter_by_id(purl, only_mapped=True))
         ]
-        if dep_url
+        if purl
         else ecosystems()
     )
     ecosystem = st.selectbox(
@@ -111,7 +111,7 @@ with st.sidebar:
         index=None,
         key="ecosystem",
         placeholder=f"{len(eco_options)} mappings available"
-        if dep_url
+        if purl
         else "Or browse a mapping",
     )
     st.info(
@@ -121,15 +121,15 @@ with st.sidebar:
     )
 
 # Mappings detail page
-if dep_url and ecosystem:
+if purl and ecosystem:
     st.query_params.clear()
-    st.query_params.id = dep_url
+    st.query_params.id = purl
     st.query_params.ecosystem = ecosystem
     full_mapping = mapping_for(ecosystem)
     st.write(f"# {full_mapping.name}")
     render_description(full_mapping)
-    st.write(f"## `{dep_url}`")
-    found_mapping_entries = list(full_mapping.iter_by_id(dep_url, only_mapped=True))
+    st.write(f"## `{purl}`")
+    found_mapping_entries = list(full_mapping.iter_by_id(purl, only_mapped=True))
     st.write(f"{len(found_mapping_entries)} mapping(s) found:")
     for i, m in enumerate(found_mapping_entries, 1):
         st.write(f"### {i}")
@@ -163,12 +163,12 @@ if dep_url and ecosystem:
             st.write("Not available in this ecosystem.")
         st.write("---")
 # Identifier detail page
-elif dep_url:
+elif purl:
     st.query_params.clear()
-    st.query_params.id = dep_url
+    st.query_params.id = purl
     provided_by = []
     for d in REGISTRY.iter_all():
-        if d["id"] == dep_url:
+        if d["id"] == purl:
             st.write(f"### `{d['id']}`")
             render_description(d)
             render_urls(d)
@@ -184,7 +184,7 @@ elif dep_url:
                         kwargs={"id": prov},
                         icon="🔗",
                     )
-        if dep_url in d.get("provides", ()):
+        if purl in d.get("provides", ()):
             provided_by.append(d["id"])
     if provided_by:
         st.write("**📥 Provided by:**")
@@ -199,15 +199,15 @@ elif dep_url:
     if available_ecos := [
         eco
         for eco in ecosystems()
-        if list(mapping_for(eco).iter_by_id(dep_url, only_mapped=True))
+        if list(mapping_for(eco).iter_by_id(purl, only_mapped=True))
     ]:
         st.write("**📍 Mappings found for:**")
         for eco in available_ecos:
             st.button(
                 mapping_for(eco).name,
-                key=f"{d}-{dep_url}-{eco}",
+                key=f"{d}-{purl}-{eco}",
                 on_click=goto,
-                kwargs={"id": dep_url, "ecosystem": eco},
+                kwargs={"id": purl, "ecosystem": eco},
                 icon="🔗",
             )
 elif ecosystem:
@@ -257,9 +257,9 @@ else:
         if provides := d.get("provides"):
             if isinstance(provides, str):
                 provides = [provides]
-            if any(item.startswith("dep:") for item in provides):
+            if any(item.startswith("pkg:") for item in provides):
                 providers.append(d)
-        elif d["id"].startswith("dep:generic/"):
+        elif d["id"].startswith("pkg:generic/"):
             canonical["generic"].append(d)
             count += 1
         else:

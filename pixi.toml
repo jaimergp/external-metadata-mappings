@@ -12,7 +12,8 @@ pre-commit = "*"
 click = ">=8.3.1,<9"  # pyproject-external constraint
 
 [pypi-dependencies]
-pyproject-external = { git = "https://github.com/jaimergp/pyproject-external.git" }
+# TODO: Temporary, while the `new-toml` branches are reviewed. Remove `branch` before merging.
+pyproject-external = { git = "https://github.com/jaimergp/pyproject-external.git", branch = "new-toml" }
 
 [tasks]
 schemas = "python schemas/schemas.py && pre-commit run --files schemas/* data/*"
