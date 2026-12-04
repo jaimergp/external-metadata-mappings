@@ -15,7 +15,7 @@ ECOSYSTEMS_FILE = HERE / "known-ecosystems.schema.json"
 MAPPING_SCHEMA_FILE = HERE / "external-mapping.schema.json"
 
 
-DepURLField = Annotated[str, Field(min_length=5, pattern=r"^dep:.+$")]
+PURLField = Annotated[str, Field(min_length=5, pattern=r"^pkg:.+$")]
 NonEmptyString = Annotated[str, Field(min_length=1)]
 
 
@@ -28,16 +28,16 @@ class Definition(BaseModel):
         use_attribute_docstrings=True,
     )
 
-    id: DepURLField
+    id: PURLField
     "PURL-like identifier."
     description: str | None = None
     "Free-form field to add some details about the package. Allows Markdown."
-    provides: DepURLField | list[DepURLField] | None = None
+    provides: PURLField | list[PURLField] | None = None
     """
     List of identifiers this entry connects to.
     Useful to annotate aliases or virtual package implementations.
     If no `provides` info is added, the entry is considered canonical.
-    MUST NOT be used with `dep:virtual/` URLs.
+    MUST NOT be used with `pkg:virtual/` PURLs.
     """
     urls: AnyUrl | list[AnyUrl] | dict[NonEmptyString, AnyUrl] | None = None
     """
@@ -50,7 +50,7 @@ class Definition(BaseModel):
 
 
 class DefinitionListModel(BaseModel):
-    """Canonical list of accepted `dep:(virtual|generic)/` packages"""
+    """Canonical list of accepted `pkg:(virtual|generic)/` packages"""
 
     model_config: ConfigDict = ConfigDict(
         extra="forbid",
@@ -299,7 +299,7 @@ class _BaseMapping(BaseModel):
         use_attribute_docstrings=True,
     )
 
-    id: DepURLField
+    id: PURLField
     """
     PURL-like identifier, as provided in the central registry,
     being mapped to ecosystem specific packages.
@@ -326,7 +326,7 @@ class MappingWithSpecs(_BaseMapping):
 class MappingWithSpecsFrom(_BaseMapping):
     """ """
 
-    specs_from: DepURLField
+    specs_from: PURLField
     """
     Identifier of another mapping entry with identical dependencies. Useful to avoid duplication.
     Cannot be used together with `specs`.

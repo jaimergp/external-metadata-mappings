@@ -1,11 +1,11 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/main/schemas/external-mapping.schema.json",
+  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/external-mapping.schema.json",
   "schema_version": 1,
   "name": "Gentoo Linux",
   "description": "Mapping for Gentoo Linux",
   "mappings": [
     {
-      "id": "dep:generic/arrow",
+      "id": "pkg:generic/arrow",
       "description": "A cross-language development platform for in-memory data",
       "specs": "dev-libs/apache-arrow",
       "urls": {
@@ -13,7 +13,7 @@
       }
     },
     {
-      "id": "dep:generic/clang",
+      "id": "pkg:generic/clang",
       "description": "C language family frontend for LLVM",
       "specs": "llvm-core/clang",
       "urls": {
@@ -21,7 +21,7 @@
       }
     },
     {
-      "id": "dep:generic/cmake",
+      "id": "pkg:generic/cmake",
       "description": "Cross platform Make",
       "specs": "dev-build/cmake",
       "urls": {
@@ -29,7 +29,7 @@
       }
     },
     {
-      "id": "dep:generic/freetype",
+      "id": "pkg:generic/freetype",
       "description": "High-quality and portable font engine",
       "specs": "media-libs/freetype:2",
       "urls": {
@@ -37,7 +37,7 @@
       }
     },
     {
-      "id": "dep:generic/git",
+      "id": "pkg:generic/git",
       "description": "Stupid content tracker: distributed VCS designed for speed and efficiency",
       "specs": "dev-vcs/git",
       "urls": {
@@ -45,7 +45,7 @@
       }
     },
     {
-      "id": "dep:generic/gmp",
+      "id": "pkg:generic/gmp",
       "description": "Library for arbitrary-precision arithmetic on different type of numbers",
       "specs": "dev-libs/gmp",
       "urls": {
@@ -53,7 +53,7 @@
       }
     },
     {
-      "id": "dep:generic/lcms2",
+      "id": "pkg:generic/lcms2",
       "description": "A lightweight, speed optimized color management engine",
       "specs": "media-libs/lcms:2",
       "urls": {
@@ -61,7 +61,7 @@
       }
     },
     {
-      "id": "dep:generic/libavif",
+      "id": "pkg:generic/libavif",
       "description": "Library for encoding and decoding .avif files",
       "specs": "media-libs/libavif",
       "urls": {
@@ -69,7 +69,7 @@
       }
     },
     {
-      "id": "dep:generic/libffi",
+      "id": "pkg:generic/libffi",
       "description": "a portable, high level programming interface to various calling conventions",
       "specs": "dev-libs/libffi",
       "urls": {
@@ -77,7 +77,7 @@
       }
     },
     {
-      "id": "dep:generic/libimagequant",
+      "id": "pkg:generic/libimagequant",
       "description": "Palette quantization library that powers pngquant and other PNG optimizers",
       "specs": "media-gfx/libimagequant",
       "urls": {
@@ -85,7 +85,7 @@
       }
     },
     {
-      "id": "dep:generic/libjpeg",
+      "id": "pkg:generic/libjpeg",
       "description": "MMX, SSE, and SSE2 SIMD accelerated JPEG library",
       "specs": "media-libs/libjpeg-turbo",
       "urls": {
@@ -93,7 +93,7 @@
       }
     },
     {
-      "id": "dep:generic/libpq",
+      "id": "pkg:generic/libpq",
       "description": "PostgreSQL RDBMS",
       "specs": "dev-db/postgresql",
       "urls": {
@@ -101,12 +101,12 @@
       }
     },
     {
-      "id": "dep:generic/libraqm",
+      "id": "pkg:generic/libraqm",
       "description": "A library for complex text layout.",
       "specs": []
     },
     {
-      "id": "dep:generic/libsodium",
+      "id": "pkg:generic/libsodium",
       "description": "Portable fork of NaCl, a higher-level cryptographic library",
       "specs": "dev-libs/libsodium",
       "urls": {
@@ -114,7 +114,7 @@
       }
     },
     {
-      "id": "dep:generic/libtiff",
+      "id": "pkg:generic/libtiff",
       "description": "Tag Image File Format (TIFF) library",
       "specs": "media-libs/tiff",
       "urls": {
@@ -122,7 +122,7 @@
       }
     },
     {
-      "id": "dep:generic/libwebp",
+      "id": "pkg:generic/libwebp",
       "description": "A lossy image compression format",
       "specs": "media-libs/libwebp",
       "urls": {
@@ -130,7 +130,7 @@
       }
     },
     {
-      "id": "dep:generic/libxcb",
+      "id": "pkg:generic/libxcb",
       "description": "X C-language Bindings library",
       "specs": "x11-libs/libxcb",
       "urls": {
@@ -138,7 +138,7 @@
       }
     },
     {
-      "id": "dep:generic/libxml2",
+      "id": "pkg:generic/libxml2",
       "description": "XML C parser and toolkit",
       "specs": "dev-libs/libxml2",
       "urls": {
@@ -146,7 +146,7 @@
       }
     },
     {
-      "id": "dep:generic/libxslt",
+      "id": "pkg:generic/libxslt",
       "description": "XSLT libraries and tools",
       "specs": "dev-libs/libxslt",
       "urls": {
@@ -154,7 +154,7 @@
       }
     },
     {
-      "id": "dep:generic/libyaml",
+      "id": "pkg:generic/libyaml",
       "description": "YAML 1.1 parser and emitter written in C",
       "specs": "dev-libs/libyaml",
       "urls": {
@@ -162,7 +162,7 @@
       }
     },
     {
-      "id": "dep:generic/llvm",
+      "id": "pkg:generic/llvm",
       "description": "Low Level Virtual Machine",
       "specs": "llvm-core/llvm",
       "urls": {
@@ -170,7 +170,7 @@
       }
     },
     {
-      "id": "dep:generic/make",
+      "id": "pkg:generic/make",
       "description": "Standard tool to compile source trees",
       "specs": "dev-build/make",
       "urls": {
@@ -178,7 +178,7 @@
       }
     },
     {
-      "id": "dep:generic/ninja",
+      "id": "pkg:generic/ninja",
       "description": "ninja symlinks",
       "specs": "app-alternatives/ninja",
       "urls": {
@@ -186,7 +186,7 @@
       }
     },
     {
-      "id": "dep:generic/openblas",
+      "id": "pkg:generic/openblas",
       "description": "Optimized BLAS library based on GotoBLAS2",
       "specs": "sci-libs/openblas",
       "urls": {
@@ -194,7 +194,7 @@
       }
     },
     {
-      "id": "dep:generic/openjpeg",
+      "id": "pkg:generic/openjpeg",
       "description": "Open-source JPEG 2000 library",
       "specs": "media-libs/openjpeg:2",
       "urls": {
@@ -202,7 +202,7 @@
       }
     },
     {
-      "id": "dep:generic/openssl",
+      "id": "pkg:generic/openssl",
       "description": "Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)",
       "specs": "dev-libs/openssl",
       "urls": {
@@ -210,7 +210,7 @@
       }
     },
     {
-      "id": "dep:generic/patch",
+      "id": "pkg:generic/patch",
       "description": "Utility to apply diffs to files",
       "specs": "sys-devel/patch",
       "urls": {
@@ -218,7 +218,7 @@
       }
     },
     {
-      "id": "dep:generic/pkg-config",
+      "id": "pkg:generic/pkg-config",
       "description": "Virtual for the pkg-config implementation",
       "specs": "virtual/pkgconfig[native-symlinks]",
       "urls": {
@@ -226,7 +226,7 @@
       }
     },
     {
-      "id": "dep:generic/python",
+      "id": "pkg:generic/python",
       "description": "An interpreted, interactive, object-oriented programming language",
       "specs": "dev-lang/python",
       "urls": {
@@ -234,7 +234,7 @@
       }
     },
     {
-      "id": "dep:generic/tk",
+      "id": "pkg:generic/tk",
       "description": "Tk Widget Set",
       "specs": "dev-lang/tk",
       "urls": {
@@ -242,7 +242,7 @@
       }
     },
     {
-      "id": "dep:generic/zlib",
+      "id": "pkg:generic/zlib",
       "description": "Standard (de)compression library",
       "specs": "sys-libs/zlib",
       "urls": {
@@ -250,7 +250,7 @@
       }
     },
     {
-      "id": "dep:github/Reference-LAPACK/lapack",
+      "id": "pkg:github/reference-lapack/lapack",
       "description": "BLAS, CBLAS, LAPACK, LAPACKE reference implementations",
       "specs": "sci-libs/lapack",
       "urls": {
@@ -258,7 +258,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/c",
+      "id": "pkg:virtual/compiler/c",
       "description": "The GNU Compiler Collection",
       "specs": "sys-devel/gcc",
       "urls": {
@@ -266,7 +266,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/c",
+      "id": "pkg:virtual/compiler/c",
       "description": "C language family frontend for LLVM",
       "specs": "llvm-core/clang",
       "urls": {
@@ -274,19 +274,19 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/c-sharp",
+      "id": "pkg:virtual/compiler/c-sharp",
       "description": "Compiler for the C# language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/cuda",
+      "id": "pkg:virtual/compiler/cuda",
       "description": "Compiler for the CUDA language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cxx",
       "description": "The GNU Compiler Collection",
       "specs": "sys-devel/gcc[cxx]",
       "urls": {
@@ -294,7 +294,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cxx",
       "description": "C language family frontend for LLVM",
       "specs": "llvm-core/clang",
       "urls": {
@@ -302,7 +302,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/fortran",
+      "id": "pkg:virtual/compiler/fortran",
       "description": "The GNU Compiler Collection",
       "specs": "sys-devel/gcc[fortran]",
       "urls": {
@@ -310,7 +310,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/fortran",
+      "id": "pkg:virtual/compiler/fortran",
       "description": "LLVM's Fortran frontend",
       "specs": "llvm-core/flang",
       "urls": {
@@ -318,37 +318,37 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/go",
+      "id": "pkg:virtual/compiler/go",
       "description": "Compiler for the Go language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/javascript",
+      "id": "pkg:virtual/compiler/javascript",
       "description": "Compiler for the JavaScript language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/obj-c",
+      "id": "pkg:virtual/compiler/obj-c",
       "description": "Compiler for the Objective C language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/obj-cxx",
+      "id": "pkg:virtual/compiler/obj-cxx",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/ocaml",
+      "id": "pkg:virtual/compiler/ocaml",
       "description": "Compiler for the OCaml language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/rust",
+      "id": "pkg:virtual/compiler/rust",
       "description": "Systems programming language originally developed by Mozilla",
       "specs": "dev-lang/rust",
       "urls": {
@@ -356,7 +356,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/rust",
+      "id": "pkg:virtual/compiler/rust",
       "description": "Systems programming language from Mozilla",
       "specs": "dev-lang/rust-bin",
       "urls": {
@@ -364,25 +364,25 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/swift",
+      "id": "pkg:virtual/compiler/swift",
       "description": "Compiler for the Swift language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/typescript",
+      "id": "pkg:virtual/compiler/typescript",
       "description": "Compiler for the TypeScript language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/zig",
+      "id": "pkg:virtual/compiler/zig",
       "description": "Compiler for the Zig language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/interface/blas",
+      "id": "pkg:virtual/interface/blas",
       "description": "Virtual for FORTRAN 77 BLAS implementation",
       "specs": "virtual/blas",
       "urls": {
@@ -390,7 +390,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/lapack",
+      "id": "pkg:virtual/interface/lapack",
       "description": "Virtual for Linear Algebra Package FORTRAN 77 (LAPACK) implementation",
       "specs": "virtual/lapack",
       "urls": {
@@ -398,13 +398,13 @@
       }
     },
     {
-      "id": "dep:virtual/interface/mpi",
+      "id": "pkg:virtual/interface/mpi",
       "description": "Message Passing Interface",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/interface/openmp",
+      "id": "pkg:virtual/interface/openmp",
       "description": "OpenMP MultiProcessing",
       "specs": [],
       "urls": {}

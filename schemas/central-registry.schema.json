@@ -8,7 +8,7 @@
         "id": {
           "description": "PURL-like identifier.",
           "minLength": 5,
-          "pattern": "^dep:.+$",
+          "pattern": "^pkg:.+$",
           "title": "Id",
           "type": "string"
         },
@@ -29,13 +29,13 @@
           "anyOf": [
             {
               "minLength": 5,
-              "pattern": "^dep:.+$",
+              "pattern": "^pkg:.+$",
               "type": "string"
             },
             {
               "items": {
                 "minLength": 5,
-                "pattern": "^dep:.+$",
+                "pattern": "^pkg:.+$",
                 "type": "string"
               },
               "type": "array"
@@ -45,7 +45,7 @@
             }
           ],
           "default": null,
-          "description": "List of identifiers this entry connects to.\nUseful to annotate aliases or virtual package implementations.\nIf no `provides` info is added, the entry is considered canonical.\nMUST NOT be used with `dep:virtual/` URLs.",
+          "description": "List of identifiers this entry connects to.\nUseful to annotate aliases or virtual package implementations.\nIf no `provides` info is added, the entry is considered canonical.\nMUST NOT be used with `pkg:virtual/` PURLs.",
           "title": "Provides"
         },
         "urls": {
@@ -91,7 +91,7 @@
     }
   },
   "additionalProperties": false,
-  "description": "Canonical list of accepted `dep:(virtual|generic)/` packages",
+  "description": "Canonical list of accepted `pkg:(virtual|generic)/` packages",
   "properties": {
     "$schema": {
       "default": "",
