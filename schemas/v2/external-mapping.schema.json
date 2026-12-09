@@ -1,5 +1,5 @@
 {
-  "$id": "https://github.com/jaimergp/external-metadata-mappings/raw/v0/schemas/central-registry.schema.json",
+  "$id": "https://github.com/jaimergp/external-metadata-mappings/raw/main/schemas/v2/external-mapping.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$defs": {
     "MappingWithSpecs": {

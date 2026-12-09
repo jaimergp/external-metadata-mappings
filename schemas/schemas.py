@@ -17,9 +17,9 @@ SCHEMA_VERSION = 2
 HERE = Path(__file__).parent
 OUTPUT_DIR = HERE / f"v{SCHEMA_VERSION}"
 ECOSYSTEMS_FILE = OUTPUT_DIR / "known-ecosystems.schema.json"
-ECOSYSTEMS_FILE_REL = ECOSYSTEMS_FILE.relative_to(HERE / "..")
+ECOSYSTEMS_FILE_REL = ECOSYSTEMS_FILE.relative_to(HERE.parent)
 MAPPING_SCHEMA_FILE = OUTPUT_DIR / "external-mapping.schema.json"
-MAPPING_SCHEMA_FILE_REL = MAPPING_SCHEMA_FILE.relative_to(HERE / "..")
+MAPPING_SCHEMA_FILE_REL = MAPPING_SCHEMA_FILE.relative_to(HERE.parent)
 
 
 PURLField = Annotated[str, Field(min_length=5, pattern=r"^pkg:.+$")]

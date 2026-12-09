@@ -2,14 +2,16 @@ import json
 import sys
 from functools import cache
 from pathlib import Path
-
+from urllib.request import urlretrieve
 
 @cache
-def canonical_ids(registry_path: Path) -> set[str]:
+def canonical_ids() -> set[str]:
     """
     Canonical IDs are those that do not implement any pkg: PURL (pkg:virtual/ are ok).
     """
-    registry = json.loads(registry_path.read_text())
+    url = "https://github.com/jaimergp/external-metadata-registry/raw/main/data/v1/registry.json"
+    path, _ = urlretrieve(url)
+    registry = json.loads(Path(path).read_text())
     return {
         item["id"]
         for item in registry["definitions"]
@@ -22,7 +24,7 @@ exit_code = 0
 
 for path in sorted(sys.argv[1:]):
     # Each mapping is checked against the registry of the same schema version (same directory)
-    CANONICAL_IDs = canonical_ids(Path(path).parent / "registry.json")
+    CANONICAL_IDs = canonical_ids()
     with open(path) as f:
         data = json.load(f)
         mapping_ids = {item["id"] for item in data["mappings"]}
