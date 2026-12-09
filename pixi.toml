@@ -2,20 +2,26 @@
 authors = ["jaimergp <jaimergp@users.noreply.github.com>"]
 channels = ["conda-forge"]
 name = "external-metadata-mappings"
-platforms = ["linux-64", "osx-64", "osx-arm64", "win-64", "linux-aarch64"]
+platforms = ["linux-64", "osx-arm64", "win-64", "linux-aarch64"]
 version = "0.2.0"
 
-[dependencies]
-pydantic = ">=2"
+[feature.app.dependencies]
 streamlit = "*"
-pre-commit = "*"
 click = ">=8.3.1,<9"  # pyproject-external constraint
-
-[pypi-dependencies]
+[feature.app.pypi-dependencies]
 # TODO: Temporary, while the `new-toml` branches are reviewed. Remove `branch` before merging.
 pyproject-external = { git = "https://github.com/jaimergp/pyproject-external.git", branch = "new-toml" }
 
-[tasks]
-schemas = "python schemas/schemas.py && pre-commit run --files schemas/*/* data/*/*"
+[feature.app.tasks]
 app = "python -m streamlit run --server.runOnSave=true app.py"
-pre-commit = "pre-commit"
+
+[feature.pre-commit.dependencies]
+prek = "*"
+pydantic = ">=2"
+[feature.pre-commit.tasks]
+schemas = "python schemas/schemas.py && prek run --files schemas/*/* data/*/*"
+prek = "prek"
+
+[environments]
+app = ["app"]
+pre-commit = ["pre-commit"]
