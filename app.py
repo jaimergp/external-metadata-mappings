@@ -11,8 +11,10 @@ from pyproject_external import Mapping, Registry
 from pyproject_external._registry import MappedSpec, PackageManager
 
 HERE = Path(__file__).parent
-DATA = HERE / "data"
-SCHEMAS = HERE / "schemas"
+#: Schema version of the data browsed by the app
+SCHEMA_VERSION = "v2"
+DATA = HERE / "data" / SCHEMA_VERSION
+SCHEMAS = HERE / "schemas" / SCHEMA_VERSION
 REGISTRY = Registry.from_path(DATA / "registry.json")
 
 st.set_page_config(

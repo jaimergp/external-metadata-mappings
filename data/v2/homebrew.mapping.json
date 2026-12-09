@@ -1,47 +1,44 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/external-mapping.schema.json",
-  "schema_version": 1,
-  "name": "Arch Linux",
-  "description": "Mapping for the Arch Linux distro",
+  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/v2/external-mapping.schema.json",
+  "schema_version": 2,
+  "name": "Homebrew",
+  "description": "Mapping for the Homebrew ecosystem",
   "mappings": [
     {
       "id": "pkg:generic/arrow",
       "description": "C++ libraries for Apache Arrow core",
-      "specs": "arrow",
+      "specs": "apache-arrow",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/arrow/"
+        "brew.sh": "https://formulae.brew.sh/formula/apache-arrow"
       }
     },
     {
       "id": "pkg:generic/clang",
-      "description": "C language family frontend for LLVM",
-      "specs": "clang",
-      "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/clang/"
-      }
+      "description": "",
+      "specs": []
     },
     {
       "id": "pkg:generic/cmake",
-      "description": "A cross-platform open-source make system",
+      "description": "Cross-platform make",
       "specs": "cmake",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/cmake/"
+        "brew.sh": "https://formulae.brew.sh/formula/cmake"
       }
     },
     {
       "id": "pkg:generic/freetype",
-      "description": "Font rasterization library",
-      "specs": "freetype2",
+      "description": "A Free, High-Quality, and Portable Font Engine. From freetype.org.",
+      "specs": "freetype",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/freetype2/"
+        "brew.sh": "https://formulae.brew.sh/formula/freetype"
       }
     },
     {
       "id": "pkg:generic/git",
-      "description": "the fast distributed version control system",
+      "description": "Distributed revision control system",
       "specs": "git",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/git/"
+        "brew.sh": "https://formulae.brew.sh/formula/git"
       }
     },
     {
@@ -49,15 +46,15 @@
       "description": "The GNU multiprecision library",
       "specs": "gmp",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/gmp/"
+        "brew.sh": "https://formulae.brew.sh/formula/gmp"
       }
     },
     {
       "id": "pkg:generic/lcms2",
       "description": "Color management engine supporting ICC profiles",
-      "specs": "lcms2",
+      "specs": "little-cms2",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/lcms2/"
+        "brew.sh": "https://formulae.brew.sh/formula/little-cms2"
       }
     },
     {
@@ -65,7 +62,7 @@
       "description": "Library for encoding and decoding .avif files",
       "specs": "libavif",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libavif/"
+        "brew.sh": "https://formulae.brew.sh/formula/libavif"
       }
     },
     {
@@ -73,7 +70,7 @@
       "description": "A Portable Foreign Function Interface Library",
       "specs": "libffi",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/libffi/"
+        "brew.sh": "https://formulae.brew.sh/formula/libffi"
       }
     },
     {
@@ -81,23 +78,31 @@
       "description": "Palette quantization library that powers pngquant and other PNG optimizers",
       "specs": "libimagequant",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libimagequant/"
+        "brew.sh": "https://formulae.brew.sh/formula/libimagequant"
+      }
+    },
+    {
+      "id": "pkg:generic/libjpeg",
+      "description": "The free library for JPEG image compression by the Independent JPEG Group",
+      "specs": "jpeg",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/jpeg"
       }
     },
     {
       "id": "pkg:generic/libjpeg",
       "description": "IJG JPEG compliant runtime library with SIMD and other optimizations",
-      "specs": "libjpeg-turbo",
+      "specs": "jpeg-turbo",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libjpeg-turbo/"
+        "brew.sh": "https://formulae.brew.sh/formula/jpeg-turbo"
       }
     },
     {
       "id": "pkg:generic/libpq",
       "description": "Postgres C API library",
-      "specs": "postgresql-libs",
+      "specs": "libpq",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/postgresql-libs/"
+        "brew.sh": "https://formulae.brew.sh/formula/libpq"
       }
     },
     {
@@ -105,15 +110,15 @@
       "description": "A library for complex text layout.",
       "specs": "libraqm",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libraqm/"
+        "brew.sh": "https://formulae.brew.sh/formula/libraqm"
       }
     },
     {
       "id": "pkg:generic/libsodium",
-      "description": "A modern, portable, easy to use crypto library",
+      "description": "NaCl networking and cryptography library",
       "specs": "libsodium",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libsodium/"
+        "brew.sh": "https://formulae.brew.sh/formula/libsodium"
       }
     },
     {
@@ -121,31 +126,20 @@
       "description": "Support for the Tag Image File Format (TIFF)",
       "specs": "libtiff",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libtiff/"
-      }
-    },
-    {
-      "id": "pkg:generic/libtiff",
-      "description": "Support for the Tag Image File Format (TIFF)",
-      "specs": "libtiff4",
-      "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libtiff/4"
+        "brew.sh": "https://formulae.brew.sh/formula/libtiff"
       }
     },
     {
       "id": "pkg:generic/libwebp",
-      "description": "WebP image library",
-      "specs": "libwebp",
-      "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libwebp/"
-      }
+      "description": "WebP image library. Not available",
+      "specs": []
     },
     {
       "id": "pkg:generic/libxcb",
-      "description": "X11 client-side library",
+      "description": "This is the C-language Binding (XCB) package to the X Window System protocol",
       "specs": "libxcb",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libxcb/"
+        "brew.sh": "https://formulae.brew.sh/formula/libxcb"
       }
     },
     {
@@ -153,7 +147,7 @@
       "description": "The XML C parser and toolkit of Gnome",
       "specs": "libxml2",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/libxml2/"
+        "brew.sh": "https://formulae.brew.sh/formula/libxml2"
       }
     },
     {
@@ -161,23 +155,23 @@
       "description": "The XSLT C library developed for the GNOME project",
       "specs": "libxslt",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libxslt/"
+        "brew.sh": "https://formulae.brew.sh/formula/libxslt"
       }
     },
     {
       "id": "pkg:generic/libyaml",
       "description": "A C library for parsing and emitting YAML",
-      "specs": "libyaml",
+      "specs": "yaml",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libyaml/"
+        "brew.sh": "https://formulae.brew.sh/formula/yaml"
       }
     },
     {
       "id": "pkg:generic/llvm",
-      "description": "Compiler infrastructure",
+      "description": "Next-gen compiler infrastructure",
       "specs": "llvm",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/llvm/"
+        "brew.sh": "https://formulae.brew.sh/formula/llvm"
       }
     },
     {
@@ -185,7 +179,7 @@
       "description": "GNU Make",
       "specs": "make",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/make/"
+        "brew.sh": "https://formulae.brew.sh/formula/make"
       }
     },
     {
@@ -193,87 +187,89 @@
       "description": "A small build system with a focus on speed",
       "specs": "ninja",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/ninja/"
+        "brew.sh": "https://formulae.brew.sh/formula/ninja"
       }
     },
     {
       "id": "pkg:generic/openblas",
-      "description": "An optimized BLAS library based on GotoBLAS2 1.13 BSD",
-      "specs": "openblas",
-      "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/openblas/"
-      }
+      "description": "",
+      "specs": []
     },
     {
       "id": "pkg:generic/openjpeg",
       "description": "An open-source JPEG 2000 codec written in C",
-      "specs": "openjpeg2",
+      "specs": "openjpeg",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/openjpeg2/"
+        "brew.sh": "https://formulae.brew.sh/formula/openjpeg"
       }
     },
     {
       "id": "pkg:generic/openssl",
-      "description": "The Open Source toolkit for Secure Sockets Layer and Transport Layer Security",
+      "description": "OpenSSL as built from sources at openssl-library.org",
       "specs": "openssl",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/openssl/"
+        "brew.sh": "https://formulae.brew.sh/formula/openssl"
       }
     },
     {
       "id": "pkg:generic/patch",
-      "description": "A utility to apply patch files to original sources",
-      "specs": "patch",
+      "description": "GNU Patch applies a diff file to an original",
+      "specs": "gpatch",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/patch/"
+        "brew.sh": "https://formulae.brew.sh/formula/gpatch"
       }
     },
     {
       "id": "pkg:generic/pkg-config",
-      "description": "Package compiler and linker metadata toolkit.",
+      "description": "Package compiler and linker metadata toolkit, from pkgconf/pkgconf",
       "specs": "pkgconf",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/pkgconf/"
+        "brew.sh": "https://formulae.brew.sh/formula/pkgconf"
       }
     },
     {
       "id": "pkg:generic/python",
-      "description": "The Python programming language",
+      "description": "The Python interpreter",
       "specs": "python",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/python/"
+        "brew.sh": "https://formulae.brew.sh/formula/python"
       }
     },
     {
       "id": "pkg:generic/tk",
-      "description": "A windowing toolkit for use with tcl",
-      "specs": "tk",
+      "description": "A dynamic programming language with GUI support. Bundles Tcl and Tk.",
+      "specs": "tcl-tk",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/tk/"
+        "brew.sh": "https://formulae.brew.sh/formula/tcl-tk"
       }
     },
     {
       "id": "pkg:generic/zlib",
-      "description": "Compression library implementing the deflate compression method found in gzip and PKZIP",
+      "description": "General-purpose lossless data-compression library, from zlib.net",
       "specs": "zlib",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/zlib/"
+        "brew.sh": "https://formulae.brew.sh/formula/zlib"
+      }
+    },
+    {
+      "id": "pkg:generic/zlib",
+      "description": "zlib data compression library for the next generation systems. From zlib-ng/zlib-ng.",
+      "specs": "zlib-ng",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/zlib-ng"
       }
     },
     {
       "id": "pkg:github/reference-lapack/lapack",
-      "description": "Linear Algebra PACKage",
-      "specs": "lapack",
-      "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/lapack/"
-      }
+      "description": "",
+      "specs": []
     },
     {
       "id": "pkg:virtual/compiler/c",
       "description": "GNU C Compiler",
       "specs": "gcc",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/gcc/"
+        "brew.sh": "https://formulae.brew.sh/formula/gcc"
       }
     },
     {
@@ -293,15 +289,15 @@
       "description": "GNU C++ Compiler",
       "specs": "gcc",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/gcc/"
+        "brew.sh": "https://formulae.brew.sh/formula/gcc"
       }
     },
     {
       "id": "pkg:virtual/compiler/fortran",
       "description": "GNU Fortran Compiler",
-      "specs": "gcc-fortran",
+      "specs": "gfortran",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/gcc-fortran/"
+        "brew.sh": "https://formulae.brew.sh/formula/gfortran"
       }
     },
     {
@@ -336,10 +332,10 @@
     },
     {
       "id": "pkg:virtual/compiler/rust",
-      "description": "The Rust compiler",
+      "description": "The default compiler for Rust",
       "specs": "rust",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/rust/"
+        "brew.sh": "https://formulae.brew.sh/formula/rust"
       }
     },
     {
@@ -362,42 +358,26 @@
     },
     {
       "id": "pkg:virtual/interface/blas",
-      "description": "Basic Linear Algebra Subprograms",
-      "specs": "blas",
-      "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra-testing/x86_64/blas/"
-      }
-    },
-    {
-      "id": "pkg:virtual/interface/blas",
-      "description": "An optimized BLAS library based on GotoBLAS2 1.13 BSD (Provides BLAS/CBLAS/LAPACK/LAPACKE system-wide)",
-      "specs": "blas-openblas",
-      "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/blas-openblas/"
-      }
-    },
-    {
-      "id": "pkg:virtual/interface/blas",
-      "description": "An optimized BLAS library based on GotoBLAS2 1.13 BSD",
+      "description": "The OpenBLAS implementation for BLAS",
       "specs": "openblas",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra-testing/x86_64/openblas/"
+        "brew.sh": "https://formulae.brew.sh/formula/openblas"
       }
     },
     {
-      "id": "pkg:virtual/interface/lapack",
-      "description": "An optimized BLAS library based on GotoBLAS2 1.13 BSD (Provides BLAS/CBLAS/LAPACK/LAPACKE system-wide)",
-      "specs": "blas-openblas",
+      "id": "pkg:virtual/interface/blas",
+      "description": "The BLIS implementation for BLAS",
+      "specs": "blis",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/blas-openblas/"
+        "brew.sh": "https://formulae.brew.sh/formula/blis"
       }
     },
     {
       "id": "pkg:virtual/interface/lapack",
-      "description": "Linear Algebra PACKage",
+      "description": "The netlib implementation for LAPACK",
       "specs": "lapack",
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/lapack/"
+        "brew.sh": "https://formulae.brew.sh/formula/lapack"
       }
     },
     {
@@ -415,28 +395,29 @@
   ],
   "package_managers": [
     {
-      "name": "pacman",
+      "name": "brew",
       "commands": {
         "install": {
           "command": [
-            "pacman",
-            "-Syu",
-            "--noconfirm",
+            "brew",
+            "install",
             "{}"
           ],
-          "multiple_specifiers": "name-only",
-          "requires_elevation": true
+          "multiple_specifiers": "always"
         },
         "query": {
           "command": [
-            "pacman",
-            "-Q",
+            "brew",
+            "list",
+            "--formula",
             "{}"
           ]
         }
       },
       "specifier_syntax": {
-        "exact_version": null,
+        "exact_version": [
+          "{name}@{version}"
+        ],
         "name_only": [
           "{name}"
         ],

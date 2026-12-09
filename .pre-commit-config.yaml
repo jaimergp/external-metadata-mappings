@@ -28,14 +28,19 @@ repos:
   - repo: https://github.com/python-jsonschema/check-jsonschema
     rev: 0.39.0
     hooks:
+      # One set of hooks per schema version: data/vN/ is checked against schemas/vN/
       - id: check-jsonschema
-        name: Check JSON Schema (Registry)
-        args: [--verbose, --schemafile, schemas/central-registry.schema.json]
-        files: ^data/registry\.json$
+        name: Check JSON Schema (Registry v2)
+        args: [--verbose, --schemafile, schemas/v2/central-registry.schema.json]
+        files: ^data/v2/registry\.json$
       - id: check-jsonschema
-        name: Check JSON Schema (Mappings)
-        args: [--verbose, --schemafile, schemas/external-mapping.schema.json]
-        files: ^data/.*\.mapping\.json$
+        name: Check JSON Schema (Mappings v2)
+        args: [--verbose, --schemafile, schemas/v2/external-mapping.schema.json]
+        files: ^data/v2/.*\.mapping\.json$
+      - id: check-jsonschema
+        name: Check JSON Schema (Known ecosystems v2)
+        args: [--verbose, --schemafile, schemas/v2/known-ecosystems.schema.json]
+        files: ^data/v2/known-ecosystems\.json$
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # Ruff version.
     rev: v0.17.3
@@ -61,4 +66,4 @@ repos:
         name: Lint central registry
         language: python
         entry: python scripts/lint-registry.py
-        files: ^data/registry\.json$
+        files: ^data/v[0-9]+/registry\.json$

@@ -1,53 +1,20 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/external-mapping.schema.json",
-  "schema_version": 1,
-  "name": "Ubuntu 26.04",
-  "description": "Mapping for the Ubuntu 26.04 LTS (Resolute) distro",
+  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/v2/external-mapping.schema.json",
+  "schema_version": 2,
+  "name": "Ubuntu 24.04",
+  "description": "Mapping for the Ubuntu 24.04 LTS (Noble) distro",
   "mappings": [
     {
       "id": "pkg:generic/arrow",
       "description": "C++ libraries for Apache Arrow core",
-      "specs": {
-        "build": [],
-        "host": [
-          "libarrow2300",
-          "libarrow-dev",
-          "libarrow-acero2300",
-          "libarrow-acero-dev",
-          "libarrow-dataset2300",
-          "libarrow-dataset-dev",
-          "libarrow-flight2300",
-          "libarrow-flight-dev",
-          "libgandiva2300",
-          "libgandiva-dev"
-        ],
-        "run": [
-          "libarrow",
-          "libarrow-acero2300",
-          "libarrow-dataset2300",
-          "libarrow-flight2300",
-          "libgandiva2300"
-        ]
-      },
-      "urls": {
-        "packages.ubuntu.com (libarrow-acero-dev)": "https://packages.ubuntu.com/resolute/libarrow-acero-dev",
-        "packages.ubuntu.com (libarrow-acero2300)": "https://packages.ubuntu.com/resolute/libarrow-acero2300",
-        "packages.ubuntu.com (libarrow-dataset-dev)": "https://packages.ubuntu.com/resolute/libarrow-dataset-dev",
-        "packages.ubuntu.com (libarrow-dataset2300)": "https://packages.ubuntu.com/resolute/libarrow-dataset2300",
-        "packages.ubuntu.com (libarrow-dev)": "https://packages.ubuntu.com/resolute/libarrow-dev",
-        "packages.ubuntu.com (libarrow-flight-dev)": "https://packages.ubuntu.com/resolute/libarrow-flight-dev",
-        "packages.ubuntu.com (libarrow-flight2300)": "https://packages.ubuntu.com/resolute/libarrow-flight2300",
-        "packages.ubuntu.com (libarrow2300)": "https://packages.ubuntu.com/resolute/libarrow2300",
-        "packages.ubuntu.com (libgandiva-dev)": "https://packages.ubuntu.com/resolute/libgandiva-dev",
-        "packages.ubuntu.com (libgandiva2300)": "https://packages.ubuntu.com/resolute/libgandiva2300"
-      }
+      "specs": []
     },
     {
       "id": "pkg:generic/clang",
       "description": "C, C++ and Objective-C compiler (LLVM based), clang binary",
       "specs": "clang",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/clang"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/clang"
       }
     },
     {
@@ -55,7 +22,7 @@
       "description": "cross-platform, open-source make system",
       "specs": "cmake",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/cmake"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/cmake"
       }
     },
     {
@@ -72,8 +39,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libfreetype-dev)": "https://packages.ubuntu.com/resolute/libfreetype-dev",
-        "packages.ubuntu.com (libfreetype6)": "https://packages.ubuntu.com/resolute/libfreetype6"
+        "packages.ubuntu.com (libfreetype6)": "https://packages.ubuntu.com/noble/libfreetype6",
+        "packages.ubuntu.com (libfreetype6-dev)": "https://packages.ubuntu.com/noble/libfreetype6-dev"
       }
     },
     {
@@ -81,7 +48,7 @@
       "description": "fast, scalable, distributed revision control system",
       "specs": "git",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/git"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/git"
       }
     },
     {
@@ -98,8 +65,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libgmp-dev)": "https://packages.ubuntu.com/resolute/libgmp-dev",
-        "packages.ubuntu.com (libgmp10)": "https://packages.ubuntu.com/resolute/libgmp10"
+        "packages.ubuntu.com (libgmp10)": "https://packages.ubuntu.com/noble/libgmp10",
+        "packages.ubuntu.com (libgmp10-dev)": "https://packages.ubuntu.com/noble/libgmp10-dev"
       }
     },
     {
@@ -116,8 +83,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (liblcms2-2)": "https://packages.ubuntu.com/resolute/liblcms2-2",
-        "packages.ubuntu.com (liblcms2-dev)": "https://packages.ubuntu.com/resolute/liblcms2-dev"
+        "packages.ubuntu.com (liblcms2-2)": "https://packages.ubuntu.com/noble/liblcms2-2",
+        "packages.ubuntu.com (liblcms2-dev)": "https://packages.ubuntu.com/noble/liblcms2-dev"
       }
     },
     {
@@ -134,8 +101,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libavif-dev)": "https://packages.ubuntu.com/resolute/libavif-dev",
-        "packages.ubuntu.com (libavif16)": "https://packages.ubuntu.com/resolute/libavif16"
+        "packages.ubuntu.com (libavif-dev)": "https://packages.ubuntu.com/noble/libavif-dev",
+        "packages.ubuntu.com (libavif16)": "https://packages.ubuntu.com/noble/libavif16"
       }
     },
     {
@@ -152,8 +119,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libffi-dev)": "https://packages.ubuntu.com/resolute/libffi-dev",
-        "packages.ubuntu.com (libffi8)": "https://packages.ubuntu.com/resolute/libffi8"
+        "packages.ubuntu.com (libffi-dev)": "https://packages.ubuntu.com/noble/libffi-dev",
+        "packages.ubuntu.com (libffi8)": "https://packages.ubuntu.com/noble/libffi8"
       }
     },
     {
@@ -170,8 +137,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libimagequant-dev)": "https://packages.ubuntu.com/resolute/libimagequant-dev",
-        "packages.ubuntu.com (libimagequant0)": "https://packages.ubuntu.com/resolute/libimagequant0"
+        "packages.ubuntu.com (libimagequant-dev)": "https://packages.ubuntu.com/noble/libimagequant-dev",
+        "packages.ubuntu.com (libimagequant0)": "https://packages.ubuntu.com/noble/libimagequant0"
       }
     },
     {
@@ -188,8 +155,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libjpeg-turbo8)": "https://packages.ubuntu.com/resolute/libjpeg-turbo8",
-        "packages.ubuntu.com (libjpeg-turbo8-dev)": "https://packages.ubuntu.com/resolute/libjpeg-turbo8-dev"
+        "packages.ubuntu.com (libjpeg-turbo8)": "https://packages.ubuntu.com/noble/libjpeg-turbo8",
+        "packages.ubuntu.com (libjpeg-turbo8-dev)": "https://packages.ubuntu.com/noble/libjpeg-turbo8-dev"
       }
     },
     {
@@ -206,8 +173,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libjpeg9)": "https://packages.ubuntu.com/resolute/libjpeg9",
-        "packages.ubuntu.com (libjpeg9-dev)": "https://packages.ubuntu.com/resolute/libjpeg9-dev"
+        "packages.ubuntu.com (libjpeg9)": "https://packages.ubuntu.com/noble/libjpeg9",
+        "packages.ubuntu.com (libjpeg9-dev)": "https://packages.ubuntu.com/noble/libjpeg9-dev"
       }
     },
     {
@@ -224,8 +191,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libjpeg62)": "https://packages.ubuntu.com/resolute/libjpeg62",
-        "packages.ubuntu.com (libjpeg62-dev)": "https://packages.ubuntu.com/resolute/libjpeg62-dev"
+        "packages.ubuntu.com (libjpeg62)": "https://packages.ubuntu.com/noble/libjpeg62",
+        "packages.ubuntu.com (libjpeg62-dev)": "https://packages.ubuntu.com/noble/libjpeg62-dev"
       }
     },
     {
@@ -242,8 +209,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libpq-dev)": "https://packages.ubuntu.com/resolute/libpq-dev",
-        "packages.ubuntu.com (libpq5)": "https://packages.ubuntu.com/resolute/libpq5"
+        "packages.ubuntu.com (libpq-dev)": "https://packages.ubuntu.com/noble/libpq-dev",
+        "packages.ubuntu.com (libpq5)": "https://packages.ubuntu.com/noble/libpq5"
       }
     },
     {
@@ -260,8 +227,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libraqm-dev)": "https://packages.ubuntu.com/resolute/libraqm-dev",
-        "packages.ubuntu.com (libraqm0)": "https://packages.ubuntu.com/resolute/libraqm0"
+        "packages.ubuntu.com (libraqm-dev)": "https://packages.ubuntu.com/noble/libraqm-dev",
+        "packages.ubuntu.com (libraqm0)": "https://packages.ubuntu.com/noble/libraqm0"
       }
     },
     {
@@ -278,8 +245,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libsodium-dev)": "https://packages.ubuntu.com/resolute/libsodium-dev",
-        "packages.ubuntu.com (libsodium23)": "https://packages.ubuntu.com/resolute/libsodium23"
+        "packages.ubuntu.com (libsodium-dev)": "https://packages.ubuntu.com/noble/libsodium-dev",
+        "packages.ubuntu.com (libsodium23)": "https://packages.ubuntu.com/noble/libsodium23"
       }
     },
     {
@@ -296,8 +263,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libtiff-dev)": "https://packages.ubuntu.com/resolute/libtiff-dev",
-        "packages.ubuntu.com (libtiff6)": "https://packages.ubuntu.com/resolute/libtiff6"
+        "packages.ubuntu.com (libtiff-dev)": "https://packages.ubuntu.com/noble/libtiff-dev",
+        "packages.ubuntu.com (libtiff6)": "https://packages.ubuntu.com/noble/libtiff6"
       }
     },
     {
@@ -314,8 +281,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libwebp-dev)": "https://packages.ubuntu.com/resolute/libwebp-dev",
-        "packages.ubuntu.com (libwebp7)": "https://packages.ubuntu.com/resolute/libwebp7"
+        "packages.ubuntu.com (libwebp-dev)": "https://packages.ubuntu.com/noble/libwebp-dev",
+        "packages.ubuntu.com (libwebp7)": "https://packages.ubuntu.com/noble/libwebp7"
       }
     },
     {
@@ -332,8 +299,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libxcb1)": "https://packages.ubuntu.com/resolute/libxcb1",
-        "packages.ubuntu.com (libxcb1-dev)": "https://packages.ubuntu.com/resolute/libxcb1-dev"
+        "packages.ubuntu.com (libxcb1)": "https://packages.ubuntu.com/noble/libxcb1",
+        "packages.ubuntu.com (libxcb1-dev)": "https://packages.ubuntu.com/noble/libxcb1-dev"
       }
     },
     {
@@ -342,14 +309,14 @@
       "specs": {
         "build": [],
         "host": [
-          "libxml2-16",
+          "libxml2",
           "libxml2-dev"
         ],
-        "run": "libxml2-16"
+        "run": "libxml2"
       },
       "urls": {
-        "packages.ubuntu.com (libxml2-16)": "https://packages.ubuntu.com/resolute/libxml2-16",
-        "packages.ubuntu.com (libxml2-dev)": "https://packages.ubuntu.com/resolute/libxml2-dev"
+        "packages.ubuntu.com (libxml2)": "https://packages.ubuntu.com/noble/libxml2",
+        "packages.ubuntu.com (libxml2-dev)": "https://packages.ubuntu.com/noble/libxml2-dev"
       }
     },
     {
@@ -364,8 +331,8 @@
         "run": "libxslt1.1"
       },
       "urls": {
-        "packages.ubuntu.com (libxslt1-dev)": "https://packages.ubuntu.com/resolute/libxslt1-dev",
-        "packages.ubuntu.com (libxslt1.1)": "https://packages.ubuntu.com/resolute/libxslt1.1"
+        "packages.ubuntu.com (libxslt1-dev)": "https://packages.ubuntu.com/noble/libxslt1-dev",
+        "packages.ubuntu.com (libxslt1.1)": "https://packages.ubuntu.com/noble/libxslt1.1"
       }
     },
     {
@@ -382,8 +349,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libyaml-0-2)": "https://packages.ubuntu.com/resolute/libyaml-0-2",
-        "packages.ubuntu.com (libyaml-dev)": "https://packages.ubuntu.com/resolute/libyaml-dev"
+        "packages.ubuntu.com (libyaml-0-2)": "https://packages.ubuntu.com/noble/libyaml-0-2",
+        "packages.ubuntu.com (libyaml-dev)": "https://packages.ubuntu.com/noble/libyaml-dev"
       }
     },
     {
@@ -391,7 +358,7 @@
       "description": "Low-Level Virtual Machine (LLVM)",
       "specs": "llvm",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/llvm"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/llvm"
       }
     },
     {
@@ -399,7 +366,7 @@
       "description": "GNU Make",
       "specs": "make",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/make"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/make"
       }
     },
     {
@@ -407,7 +374,7 @@
       "description": "A small build system with a focus on speed",
       "specs": "ninja-build",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/ninja-build"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/ninja-build"
       }
     },
     {
@@ -424,8 +391,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libopenblas-dev)": "https://packages.ubuntu.com/resolute/libopenblas-dev",
-        "packages.ubuntu.com (libopenblas0)": "https://packages.ubuntu.com/resolute/libopenblas0"
+        "packages.ubuntu.com (libopenblas-dev)": "https://packages.ubuntu.com/noble/libopenblas-dev",
+        "packages.ubuntu.com (libopenblas0)": "https://packages.ubuntu.com/noble/libopenblas0"
       }
     },
     {
@@ -442,8 +409,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libopenjp2-7)": "https://packages.ubuntu.com/resolute/libopenjp2-7",
-        "packages.ubuntu.com (libopenjp2-7-dev)": "https://packages.ubuntu.com/resolute/libopenjp2-7-dev"
+        "packages.ubuntu.com (libopenjp2-7)": "https://packages.ubuntu.com/noble/libopenjp2-7",
+        "packages.ubuntu.com (libopenjp2-7-dev)": "https://packages.ubuntu.com/noble/libopenjp2-7-dev"
       }
     },
     {
@@ -463,8 +430,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libssl-dev)": "https://packages.ubuntu.com/resolute/libssl-dev",
-        "packages.ubuntu.com (openssl)": "https://packages.ubuntu.com/resolute/openssl"
+        "packages.ubuntu.com (libssl-dev)": "https://packages.ubuntu.com/noble/libssl-dev",
+        "packages.ubuntu.com (openssl)": "https://packages.ubuntu.com/noble/openssl"
       }
     },
     {
@@ -472,7 +439,7 @@
       "description": "Apply a diff file to an original",
       "specs": "patch",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/patch"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/patch"
       }
     },
     {
@@ -480,7 +447,7 @@
       "description": "Package compiler and linker metadata toolkit.",
       "specs": "pkgconf",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/pkgconf"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/pkgconf"
       }
     },
     {
@@ -488,22 +455,22 @@
       "description": "The Python interpreter",
       "specs": {
         "build": [
-          "python3-dev",
+          "python3.12-dev",
           "python-is-python3"
         ],
         "host": [
-          "libpython3-dev"
+          "libpython3.12-dev"
         ],
         "run": [
-          "python3",
+          "python3.12",
           "python-is-python3"
         ]
       },
       "urls": {
-        "packages.ubuntu.com (libpython3-dev)": "https://packages.ubuntu.com/resolute/libpython3-dev",
-        "packages.ubuntu.com (python-is-python3)": "https://packages.ubuntu.com/resolute/python-is-python3",
-        "packages.ubuntu.com (python3)": "https://packages.ubuntu.com/resolute/python3",
-        "packages.ubuntu.com (python3-dev)": "https://packages.ubuntu.com/resolute/python3-dev"
+        "packages.ubuntu.com (libpython3.12-dev)": "https://packages.ubuntu.com/noble/libpython3.12-dev",
+        "packages.ubuntu.com (python-is-python3)": "https://packages.ubuntu.com/noble/python-is-python3",
+        "packages.ubuntu.com (python3.12)": "https://packages.ubuntu.com/noble/python3.12",
+        "packages.ubuntu.com (python3.12-dev)": "https://packages.ubuntu.com/noble/python3.12-dev"
       }
     },
     {
@@ -520,8 +487,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (tk)": "https://packages.ubuntu.com/resolute/tk",
-        "packages.ubuntu.com (tk-dev)": "https://packages.ubuntu.com/resolute/tk-dev"
+        "packages.ubuntu.com (tk)": "https://packages.ubuntu.com/noble/tk",
+        "packages.ubuntu.com (tk-dev)": "https://packages.ubuntu.com/noble/tk-dev"
       }
     },
     {
@@ -538,8 +505,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (zlib1g)": "https://packages.ubuntu.com/resolute/zlib1g",
-        "packages.ubuntu.com (zlib1g-dev)": "https://packages.ubuntu.com/resolute/zlib1g-dev"
+        "packages.ubuntu.com (zlib1g)": "https://packages.ubuntu.com/noble/zlib1g",
+        "packages.ubuntu.com (zlib1g-dev)": "https://packages.ubuntu.com/noble/zlib1g-dev"
       }
     },
     {
@@ -556,8 +523,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (liblapack-dev)": "https://packages.ubuntu.com/resolute/liblapack-dev",
-        "packages.ubuntu.com (liblapack3)": "https://packages.ubuntu.com/resolute/liblapack3"
+        "packages.ubuntu.com (liblapack-dev)": "https://packages.ubuntu.com/noble/liblapack-dev",
+        "packages.ubuntu.com (liblapack3)": "https://packages.ubuntu.com/noble/liblapack3"
       }
     },
     {
@@ -565,7 +532,7 @@
       "description": "GNU C Compiler",
       "specs": "gcc",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/gcc"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/gcc"
       }
     },
     {
@@ -585,7 +552,7 @@
       "description": "GNU C++ Compiler",
       "specs": "g++",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/g++"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/g++"
       }
     },
     {
@@ -593,7 +560,7 @@
       "description": "GNU Fortran Compiler",
       "specs": "gfortran",
       "urls": {
-        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/gfortran"
+        "packages.ubuntu.com": "https://packages.ubuntu.com/noble/gfortran"
       }
     },
     {
@@ -634,8 +601,8 @@
         "rustc"
       ],
       "urls": {
-        "packages.ubuntu.com (cargo)": "https://packages.ubuntu.com/resolute/cargo",
-        "packages.ubuntu.com (rustc)": "https://packages.ubuntu.com/resolute/rustc"
+        "packages.ubuntu.com (cargo)": "https://packages.ubuntu.com/noble/cargo",
+        "packages.ubuntu.com (rustc)": "https://packages.ubuntu.com/noble/rustc"
       }
     },
     {
@@ -668,8 +635,8 @@
         "run": "libblas3"
       },
       "urls": {
-        "packages.ubuntu.com (libblas-dev)": "https://packages.ubuntu.com/resolute/libblas-dev",
-        "packages.ubuntu.com (libblas3)": "https://packages.ubuntu.com/resolute/libblas3"
+        "packages.ubuntu.com (libblas-dev)": "https://packages.ubuntu.com/noble/libblas-dev",
+        "packages.ubuntu.com (libblas3)": "https://packages.ubuntu.com/noble/libblas3"
       }
     },
     {
@@ -686,8 +653,8 @@
         ]
       },
       "urls": {
-        "packages.ubuntu.com (liblapack-dev)": "https://packages.ubuntu.com/resolute/liblapack-dev",
-        "packages.ubuntu.com (liblapack3)": "https://packages.ubuntu.com/resolute/liblapack3"
+        "packages.ubuntu.com (liblapack-dev)": "https://packages.ubuntu.com/noble/liblapack-dev",
+        "packages.ubuntu.com (liblapack3)": "https://packages.ubuntu.com/noble/liblapack3"
       }
     },
     {

@@ -1,6 +1,6 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/external-mapping.schema.json",
-  "schema_version": 1,
+  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/v2/external-mapping.schema.json",
+  "schema_version": 2,
   "name": "vcpkg",
   "description": "Mapping for the vcpkg ecosystem",
   "mappings": [

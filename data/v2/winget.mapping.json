@@ -1,82 +1,85 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/external-mapping.schema.json",
-  "schema_version": 1,
-  "name": "PyPI",
-  "description": "Mapping for the external dependencies found in PyPI",
+  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/v2/external-mapping.schema.json",
+  "schema_version": 2,
+  "name": "Winget",
+  "description": "Mapping for the Winget ecosystem",
   "mappings": [
     {
       "id": "pkg:generic/arrow",
-      "description": "C++ libraries for Apache Arrow",
-      "specs": [],
-      "urls": {}
+      "description": "C++ libraries for Apache Arrow core",
+      "specs": []
     },
     {
       "id": "pkg:generic/clang",
-      "description": "Development headers and libraries for Clang",
-      "specs": [],
-      "urls": {}
+      "description": "A collection of modular and reusable compiler and toolchain technologies.",
+      "specs": "LLVM.LLVM",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/LLVM.LLVM"
+      }
     },
     {
       "id": "pkg:generic/cmake",
-      "description": "CMake is an open-source, cross-platform family of tools designed to build, test and package software",
-      "specs": "cmake",
-      "urls": {
-        "project": "https://pypi.org/project/cmake/"
-      }
+      "description": "",
+      "specs": []
     },
     {
       "id": "pkg:generic/freetype",
       "description": "A Free, High-Quality, and Portable Font Engine. From freetype.org.",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/git",
-      "description": "",
-      "specs": [],
-      "urls": {}
+      "description": "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.",
+      "specs": "Git.Git",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Git.Git"
+      }
     },
     {
       "id": "pkg:generic/gmp",
       "description": "The GNU multiprecision library",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/lcms2",
-      "description": "Open Source Color Management Engine",
-      "specs": [],
-      "urls": {}
+      "description": "Color management engine supporting ICC profiles",
+      "specs": []
     },
     {
       "id": "pkg:generic/libavif",
       "description": "Library for encoding and decoding .avif files.",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/libffi",
       "description": "A Portable Foreign Function Interface Library",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/libimagequant",
       "description": "Palette quantization library that powers pngquant and other PNG optimizers",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/libjpeg",
-      "description": "The free library for JPEG image compression by the Independent JPEG Group",
-      "specs": [],
-      "urls": {}
+      "description": "IJG JPEG compliant runtime library with SIMD and other optimizations, for MSVC",
+      "specs": "turbo.libjpeg-turbo.VC",
+      "urls": {
+        "winget.run": "https://winget.run/pkg/libjpeg-turbo/libjpeg-turbo.VC"
+      }
+    },
+    {
+      "id": "pkg:generic/libjpeg",
+      "description": "IJG JPEG compliant runtime library with SIMD and other optimizations, for GCC",
+      "specs": "turbo.libjpeg-turbo.GCC",
+      "urls": {
+        "winget.run": "https://winget.run/pkg/libjpeg-turbo/libjpeg-turbo.GCC"
+      }
     },
     {
       "id": "pkg:generic/libpq",
-      "description": "The postgres runtime libraries and utilities (not the server itself)",
-      "specs": [],
-      "urls": {}
+      "description": "Postgres C API library",
+      "specs": []
     },
     {
       "id": "pkg:generic/libraqm",
@@ -85,135 +88,127 @@
     },
     {
       "id": "pkg:generic/libsodium",
-      "description": "Modern and easy-to-use crypto library",
-      "specs": [],
-      "urls": {}
+      "description": "A modern and easy-to-use crypto library",
+      "specs": []
     },
     {
       "id": "pkg:generic/libtiff",
       "description": "Support for the Tag Image File Format (TIFF)",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/libwebp",
       "description": "WebP image library.",
-      "specs": [],
-      "urls": {}
+      "specs": "Google.Libwebp",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Google.Libwebp"
+      }
     },
     {
       "id": "pkg:generic/libxcb",
       "description": "This is the C-language Binding (XCB) package to the X Window System protocol",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/libxml2",
       "description": "The XML C parser and toolkit of Gnome",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/libxslt",
       "description": "The XSLT C library developed for the GNOME project",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/libyaml",
       "description": "A C library for parsing and emitting YAML",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/llvm",
-      "description": "Development headers and libraries for LLVM",
-      "specs": [],
-      "urls": {}
+      "description": "A collection of modular and reusable compiler and toolchain technologies.",
+      "specs": "LLVM.LLVM",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/LLVM.LLVM"
+      }
     },
     {
       "id": "pkg:generic/make",
       "description": "GNU Make",
-      "specs": "gnumake",
-      "urls": {
-        "project": "https://pypi.org/project/gnumake/"
-      }
+      "specs": []
     },
     {
       "id": "pkg:generic/ninja",
       "description": "A small build system with a focus on speed",
-      "specs": "ninja",
+      "specs": "Ninja-build.Ninja",
       "urls": {
-        "project": "https://pypi.org/project/ninja/"
+        "winstall.app": "https://winstall.app/apps/Ninja-build.Ninja"
       }
     },
     {
       "id": "pkg:generic/openblas",
-      "description": "An OpenBLAS build suitable for vendoring into wheels",
-      "specs": [
-        "scipy-openblas32",
-        "scipy-openblas64"
-      ],
-      "urls": {
-        "project (scipy-openblas32)": "https://pypi.org/project/scipy-openblas32/",
-        "project (scipy-openblas64)": "https://pypi.org/project/scipy-openblas64/"
-      }
+      "description": "",
+      "specs": []
     },
     {
       "id": "pkg:generic/openjpeg",
       "description": "An open-source JPEG 2000 codec written in C",
-      "specs": [],
-      "urls": {}
+      "specs": []
     },
     {
       "id": "pkg:generic/openssl",
-      "description": "OpenSSL as built from sources at openssl.org",
-      "specs": [],
-      "urls": {}
-    },
-    {
-      "id": "pkg:generic/patch",
-      "description": "",
-      "specs": [],
-      "urls": {}
-    },
-    {
-      "id": "pkg:generic/pkg-config",
-      "description": "`pkgconf` is a program which helps with discovering library dependencies and configuring compiler and linker flags.",
-      "specs": "pkgconf",
+      "description": "OpenSSL built by ShiningLight",
+      "specs": "ShiningLight.OpenSSL",
       "urls": {
-        "project": "https://pypi.org/project/pkgconf/"
+        "winstall.app": "https://winstall.app/apps/ShiningLight.OpenSSL"
       }
     },
     {
+      "id": "pkg:generic/patch",
+      "description": "'patch' takes a patch file containing a difference listing produced by diff and applies those differences to one or more original files, producing patched versions.",
+      "specs": "GnuWin32.Patch",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/GnuWin32.Patch"
+      }
+    },
+    {
+      "id": "pkg:generic/pkg-config",
+      "description": "Package compiler and linker metadata toolkit.",
+      "specs": []
+    },
+    {
       "id": "pkg:generic/python",
-      "description": "The Python interpreter",
-      "specs": [],
-      "urls": {}
+      "description": "",
+      "specs": "Python.Python.3.11",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Python.Python.3.11"
+      }
     },
     {
       "id": "pkg:generic/tk",
       "description": "A dynamic programming language with GUI support. Bundles Tcl and Tk.",
-      "specs": [],
-      "urls": {}
+      "specs": "Magicsplat.TclTk",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Magicsplat.TclTk"
+      }
     },
     {
       "id": "pkg:generic/zlib",
-      "description": "Massively spiffy yet delicately unobtrusive compression library.",
-      "specs": [],
-      "urls": {}
+      "description": "General-purpose lossless data-compression library, from zlib.net",
+      "specs": []
     },
     {
       "id": "pkg:github/reference-lapack/lapack",
-      "description": "Linear Algebra PACKage",
-      "specs": [],
-      "urls": {}
+      "description": "",
+      "specs": []
     },
     {
       "id": "pkg:virtual/compiler/c",
-      "description": "The default compiler for C",
-      "specs": [],
-      "urls": {}
+      "description": "MSVC Compilers",
+      "specs": "Microsoft.VisualStudio.2022.Community",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Microsoft.VisualStudio.2022.Community"
+      }
     },
     {
       "id": "pkg:virtual/compiler/c-sharp",
@@ -229,15 +224,19 @@
     },
     {
       "id": "pkg:virtual/compiler/cxx",
-      "description": "The default compiler for C++",
-      "specs": [],
-      "urls": {}
+      "description": "MSVC Compilers",
+      "specs": "Microsoft.VisualStudio.2022.Community",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Microsoft.VisualStudio.2022.Community"
+      }
     },
     {
       "id": "pkg:virtual/compiler/fortran",
-      "description": "The default compiler for Fortran",
-      "specs": [],
-      "urls": {}
+      "description": "Intel Fortran compilers",
+      "specs": "Intel.FortranCompiler",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Intel.FortranCompiler"
+      }
     },
     {
       "id": "pkg:virtual/compiler/go",
@@ -271,9 +270,19 @@
     },
     {
       "id": "pkg:virtual/compiler/rust",
-      "description": "The default compiler for Rust",
-      "specs": [],
-      "urls": {}
+      "description": "The Rust compiler, built with the GNU toolchain",
+      "specs": "Rustlang.Rust.GNU",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Rustlang.Rust.GNU"
+      }
+    },
+    {
+      "id": "pkg:virtual/compiler/rust",
+      "description": "The Rust compiler, built with the MSVC toolchain",
+      "specs": "Rustlang.Rust.MSVC",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Rustlang.Rust.MSVC"
+      }
     },
     {
       "id": "pkg:virtual/compiler/swift",
@@ -295,14 +304,16 @@
     },
     {
       "id": "pkg:virtual/interface/blas",
-      "description": "A metapackage for any BLAS implementation",
-      "specs_from": "pkg:generic/openblas"
+      "description": "The MKL implementation for BLAS",
+      "specs": "Intel.oneMKL",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/Intel.oneMKL"
+      }
     },
     {
       "id": "pkg:virtual/interface/lapack",
-      "description": "The default implementation for LAPACK",
-      "specs": [],
-      "urls": {}
+      "description": "The MKL implementation for LAPACK",
+      "specs_from": "pkg:virtual/interface/blas"
     },
     {
       "id": "pkg:virtual/interface/mpi",
@@ -319,83 +330,36 @@
   ],
   "package_managers": [
     {
-      "name": "pip",
+      "name": "winget",
       "commands": {
         "install": {
           "command": [
-            "pip",
+            "winget",
             "install",
-            "--yes",
+            "--exact",
+            "--id",
             "{}"
-          ]
+          ],
+          "multiple_specifiers": "name-only"
         },
         "query": {
           "command": [
-            "pip",
-            "show",
+            "winget",
+            "list",
             "{}"
           ]
         }
       },
       "specifier_syntax": {
         "exact_version": [
-          "{name}==={version}"
+          "{name}",
+          "--version",
+          "{version}"
         ],
         "name_only": [
           "{name}"
         ],
-        "version_ranges": {
-          "and": ",",
-          "equal": "=={version}",
-          "greater_than": ">{version}",
-          "greater_than_equal": ">={version}",
-          "less_than": "<{version}",
-          "less_than_equal": "<={version}",
-          "syntax": [
-            "{name}{ranges}"
-          ]
-        }
-      }
-    },
-    {
-      "name": "uv",
-      "commands": {
-        "install": {
-          "command": [
-            "uv",
-            "pip",
-            "install",
-            "--yes",
-            "{}"
-          ]
-        },
-        "query": {
-          "command": [
-            "uv",
-            "pip",
-            "show",
-            "{}"
-          ]
-        }
-      },
-      "specifier_syntax": {
-        "exact_version": [
-          "{name}==={version}"
-        ],
-        "name_only": [
-          "{name}"
-        ],
-        "version_ranges": {
-          "and": ",",
-          "equal": "=={version}",
-          "greater_than": ">{version}",
-          "greater_than_equal": ">={version}",
-          "less_than": "<{version}",
-          "less_than_equal": "<={version}",
-          "syntax": [
-            "{name}{ranges}"
-          ]
-        }
+        "version_ranges": null
       }
     }
   ]

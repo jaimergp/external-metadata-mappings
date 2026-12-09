@@ -1,8 +1,8 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/external-mapping.schema.json",
-  "schema_version": 1,
-  "name": "Winget",
-  "description": "Mapping for the Winget ecosystem",
+  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/v2/external-mapping.schema.json",
+  "schema_version": 2,
+  "name": "Chocolatey",
+  "description": "Mapping for the Chocolatey ecosystem",
   "mappings": [
     {
       "id": "pkg:generic/arrow",
@@ -11,16 +11,16 @@
     },
     {
       "id": "pkg:generic/clang",
-      "description": "A collection of modular and reusable compiler and toolchain technologies.",
-      "specs": "LLVM.LLVM",
-      "urls": {
-        "winstall.app": "https://winstall.app/apps/LLVM.LLVM"
-      }
+      "description": "",
+      "specs": []
     },
     {
       "id": "pkg:generic/cmake",
-      "description": "",
-      "specs": []
+      "description": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
+      "specs": "cmake",
+      "urls": {
+        "chocolatey.org": "https://community.chocolatey.org/packages/cmake"
+      }
     },
     {
       "id": "pkg:generic/freetype",
@@ -29,10 +29,10 @@
     },
     {
       "id": "pkg:generic/git",
-      "description": "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.",
-      "specs": "Git.Git",
+      "description": "Git for Windows focuses on offering a lightweight, native set of tools that bring the full feature set of the Git SCM to Windows while providing appropriate user interfaces for experienced Git users and novices alike",
+      "specs": "git",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/Git.Git"
+        "chocolatey.org": "https://community.chocolatey.org/packages/git"
       }
     },
     {
@@ -63,18 +63,12 @@
     {
       "id": "pkg:generic/libjpeg",
       "description": "IJG JPEG compliant runtime library with SIMD and other optimizations, for MSVC",
-      "specs": "turbo.libjpeg-turbo.VC",
-      "urls": {
-        "winget.run": "https://winget.run/pkg/libjpeg-turbo/libjpeg-turbo.VC"
-      }
+      "specs": []
     },
     {
       "id": "pkg:generic/libjpeg",
       "description": "IJG JPEG compliant runtime library with SIMD and other optimizations, for GCC",
-      "specs": "turbo.libjpeg-turbo.GCC",
-      "urls": {
-        "winget.run": "https://winget.run/pkg/libjpeg-turbo/libjpeg-turbo.GCC"
-      }
+      "specs": []
     },
     {
       "id": "pkg:generic/libpq",
@@ -88,7 +82,7 @@
     },
     {
       "id": "pkg:generic/libsodium",
-      "description": "A modern and easy-to-use crypto library",
+      "description": "A modern, portable, easy to use crypto library",
       "specs": []
     },
     {
@@ -99,10 +93,7 @@
     {
       "id": "pkg:generic/libwebp",
       "description": "WebP image library.",
-      "specs": "Google.Libwebp",
-      "urls": {
-        "winstall.app": "https://winstall.app/apps/Google.Libwebp"
-      }
+      "specs": []
     },
     {
       "id": "pkg:generic/libxcb",
@@ -126,23 +117,26 @@
     },
     {
       "id": "pkg:generic/llvm",
-      "description": "A collection of modular and reusable compiler and toolchain technologies.",
-      "specs": "LLVM.LLVM",
+      "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
+      "specs": "llvm",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/LLVM.LLVM"
+        "chocolatey.org": "https://community.chocolatey.org/packages/llvm"
       }
     },
     {
       "id": "pkg:generic/make",
-      "description": "GNU Make",
-      "specs": []
+      "description": "GNU Make is a tool which controls the generation of executables and other non-source files of a program from the program's source files.",
+      "specs": "make",
+      "urls": {
+        "chocolatey.org": "https://community.chocolatey.org/packages/make"
+      }
     },
     {
       "id": "pkg:generic/ninja",
       "description": "A small build system with a focus on speed",
-      "specs": "Ninja-build.Ninja",
+      "specs": "ninja",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/Ninja-build.Ninja"
+        "chocolatey.org": "https://community.chocolatey.org/packages/ninja"
       }
     },
     {
@@ -157,18 +151,18 @@
     },
     {
       "id": "pkg:generic/openssl",
-      "description": "OpenSSL built by ShiningLight",
-      "specs": "ShiningLight.OpenSSL",
+      "description": "The Win32/Win64 OpenSSL Installation Project is dedicated to providing a simple installation of OpenSSL for Microsoft Windows.",
+      "specs": "openssl",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/ShiningLight.OpenSSL"
+        "chocolatey.org": "https://community.chocolatey.org/packages/openssl"
       }
     },
     {
       "id": "pkg:generic/patch",
-      "description": "'patch' takes a patch file containing a difference listing produced by diff and applies those differences to one or more original files, producing patched versions.",
-      "specs": "GnuWin32.Patch",
+      "description": "'patch' takes a patch file containing a difference listing produced by diff and applies those differences to one or more original files, producing patched versions",
+      "specs": "patch",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/GnuWin32.Patch"
+        "chocolatey.org": "https://community.chocolatey.org/packages/patch"
       }
     },
     {
@@ -178,19 +172,16 @@
     },
     {
       "id": "pkg:generic/python",
-      "description": "",
-      "specs": "Python.Python.3.11",
+      "description": "The Python interpreter (3.13)",
+      "specs": "python313",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/Python.Python.3.11"
+        "chocolatey.org": "https://community.chocolatey.org/packages/python313"
       }
     },
     {
       "id": "pkg:generic/tk",
       "description": "A dynamic programming language with GUI support. Bundles Tcl and Tk.",
-      "specs": "Magicsplat.TclTk",
-      "urls": {
-        "winstall.app": "https://winstall.app/apps/Magicsplat.TclTk"
-      }
+      "specs": []
     },
     {
       "id": "pkg:generic/zlib",
@@ -204,10 +195,10 @@
     },
     {
       "id": "pkg:virtual/compiler/c",
-      "description": "MSVC Compilers",
-      "specs": "Microsoft.VisualStudio.2022.Community",
+      "description": "Microsoft Visual Studio 2022 Build Tools",
+      "specs": "visualstudio2022buildtools",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/Microsoft.VisualStudio.2022.Community"
+        "chocolatey.org": "https://community.chocolatey.org/packages/visualstudio2022buildtools"
       }
     },
     {
@@ -224,19 +215,16 @@
     },
     {
       "id": "pkg:virtual/compiler/cxx",
-      "description": "MSVC Compilers",
-      "specs": "Microsoft.VisualStudio.2022.Community",
+      "description": "Microsoft Visual Studio 2022 Build Tools",
+      "specs": "visualstudio2022buildtools",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/Microsoft.VisualStudio.2022.Community"
+        "chocolatey.org": "https://community.chocolatey.org/packages/visualstudio2022buildtools"
       }
     },
     {
       "id": "pkg:virtual/compiler/fortran",
       "description": "Intel Fortran compilers",
-      "specs": "Intel.FortranCompiler",
-      "urls": {
-        "winstall.app": "https://winstall.app/apps/Intel.FortranCompiler"
-      }
+      "specs": []
     },
     {
       "id": "pkg:virtual/compiler/go",
@@ -270,18 +258,18 @@
     },
     {
       "id": "pkg:virtual/compiler/rust",
-      "description": "The Rust compiler, built with the GNU toolchain",
-      "specs": "Rustlang.Rust.GNU",
+      "description": "The Rust compiler (GNU ABI)",
+      "specs": "rust",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/Rustlang.Rust.GNU"
+        "chocolatey.org": "https://community.chocolatey.org/packages/rust"
       }
     },
     {
       "id": "pkg:virtual/compiler/rust",
-      "description": "The Rust compiler, built with the MSVC toolchain",
-      "specs": "Rustlang.Rust.MSVC",
+      "description": "The Rust compiler (Visual Studio ABI)",
+      "specs": "rust-ms",
       "urls": {
-        "winstall.app": "https://winstall.app/apps/Rustlang.Rust.MSVC"
+        "chocolatey.org": "https://community.chocolatey.org/packages/rust-ms"
       }
     },
     {
@@ -304,16 +292,13 @@
     },
     {
       "id": "pkg:virtual/interface/blas",
-      "description": "The MKL implementation for BLAS",
-      "specs": "Intel.oneMKL",
-      "urls": {
-        "winstall.app": "https://winstall.app/apps/Intel.oneMKL"
-      }
+      "description": "",
+      "specs": []
     },
     {
       "id": "pkg:virtual/interface/lapack",
-      "description": "The MKL implementation for LAPACK",
-      "specs_from": "pkg:virtual/interface/blas"
+      "description": "",
+      "specs": []
     },
     {
       "id": "pkg:virtual/interface/mpi",
@@ -330,22 +315,21 @@
   ],
   "package_managers": [
     {
-      "name": "winget",
+      "name": "choco",
       "commands": {
         "install": {
           "command": [
-            "winget",
+            "choco",
             "install",
-            "--exact",
-            "--id",
             "{}"
           ],
           "multiple_specifiers": "name-only"
         },
         "query": {
           "command": [
-            "winget",
+            "choco",
             "list",
+            "--local-only",
             "{}"
           ]
         }
@@ -353,8 +337,7 @@
       "specifier_syntax": {
         "exact_version": [
           "{name}",
-          "--version",
-          "{version}"
+          "--version={version}"
         ],
         "name_only": [
           "{name}"

@@ -1,21 +1,28 @@
 import json
 import sys
+from functools import cache
 from pathlib import Path
 
-REGISTRY_PATH = Path(__file__).parent.parent / "data" / "registry.json"
-REGISTRY = json.loads(REGISTRY_PATH.read_text())
-ALL_IDs = {item["id"] for item in REGISTRY["definitions"]}
-CANONICAL_IDs = {
-    # Canonical IDs are those that do not implement any pkg: PURL (pkg:virtual/ are ok)
-    item["id"]
-    for item in REGISTRY["definitions"]
-    if not item.get("provides")
-    or all(item.startswith("pkg:virtual/") for item in item.get("provides"))
-}
+
+@cache
+def canonical_ids(registry_path: Path) -> set[str]:
+    """
+    Canonical IDs are those that do not implement any pkg: PURL (pkg:virtual/ are ok).
+    """
+    registry = json.loads(registry_path.read_text())
+    return {
+        item["id"]
+        for item in registry["definitions"]
+        if not item.get("provides")
+        or all(item.startswith("pkg:virtual/") for item in item.get("provides"))
+    }
+
 
 exit_code = 0
 
 for path in sorted(sys.argv[1:]):
+    # Each mapping is checked against the registry of the same schema version (same directory)
+    CANONICAL_IDs = canonical_ids(Path(path).parent / "registry.json")
     with open(path) as f:
         data = json.load(f)
         mapping_ids = {item["id"] for item in data["mappings"]}

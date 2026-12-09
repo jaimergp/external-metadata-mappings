@@ -16,6 +16,6 @@ click = ">=8.3.1,<9"  # pyproject-external constraint
 pyproject-external = { git = "https://github.com/jaimergp/pyproject-external.git", branch = "new-toml" }
 
 [tasks]
-schemas = "python schemas/schemas.py && pre-commit run --files schemas/* data/*"
+schemas = "python schemas/schemas.py && pre-commit run --files schemas/*/* data/*/*"
 app = "python -m streamlit run --server.runOnSave=true app.py"
 pre-commit = "pre-commit"
