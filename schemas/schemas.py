@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-Generate a JSON schema for PEP-XXX mappings
+Generate a JSON schema for PEP-804 mappings
 """
 
 import json
