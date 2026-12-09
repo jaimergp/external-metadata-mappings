@@ -4,6 +4,7 @@ from functools import cache
 from pathlib import Path
 from urllib.request import urlretrieve
 
+
 @cache
 def canonical_ids() -> set[str]:
     """
