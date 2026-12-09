@@ -1,14 +1,13 @@
-# Registry and mappings for external metadata
+# Mappings for external metadata
 
-This repository prototypes schemas for [PEP-725](https://peps.python.org/pep-0725/)-adjacent PURL-like registry and downstream mappings could look like.
+This repository prototypes schemas for [PEP-804](https://peps.python.org/pep-0725/) downstream mappings.
 
 A Streamlit app to navigate the examples is published at https://external-metadata-mappings.streamlit.app.
 
 ## Overview of contents
 
-There are three schemas, all built from `schemas/schemas.py` and stored as JSON schemas in `schemas/v2/`:
+There are two schemas, all built from `schemas/schemas.py` and stored as JSON schemas in `schemas/v2/`:
 
-- `central-registry.schema.json`: Defines the list of canonical identifiers, and its most common "providers". A concrete example of how this schema applies to a real life scenario is given in `data/v2/registry.json`.
 - `known-ecosystems.schema.json`: Defines the list of ecosystems that are known to provide a mapping (located at the given URL), as well as their package manager names. An example is given in `data/v2/known-ecosystems.json`.
 - `external-mapping.schema.json`: Defines how the mappings that provide package names for canonical identifiers would look like. These are designed to be hosted by the target ecosystems (e.g. Linux distributions, Homebrew, Winget, conda-forge, etc). Concrete examples can be found under the `data/v2/*.mapping.json` files.
 
@@ -34,9 +33,7 @@ The `scripts/` folder hosts custom linting logic used in the `pre-commit` config
 
 ## Design decisions
 
-- A single registry implementation is assumed to exist.
 - Many mappings can exist, each maintained by different communities if necessary. They are meant to refer to the single registry as the source of canonical identifiers that can be mapped to ecosystem-native package specifiers.
-- A canonical identifier is defined in a registry by an `definitions` entry that does not provide any other `pkg:` identifier. If it only provides one or more `pkg:virtual/` identifiers, it is still considered canonical.
 - Mappings are only required to provide mapped values for canonical identifiers. They can still provide for non-canonical ones, but it's not necessary. If the ecosystem has not packaged the project behind a canonical identifier, then `specs` must be an empty list.
 
 ## Open questions
@@ -51,6 +48,7 @@ The `scripts/` folder hosts custom linting logic used in the `pre-commit` config
 
 ## Related projects
 
+- [`external-metadata-registry`](https://github.com/jaimergp/external-metadata-registry): Defines the source registry of upstream PURLs to be mapped here. This used to be part of this repo but it's now split for better separation of concerns.
 - [`external-deps-build`](https://github.com/rgommers/external-deps-build): CI workflows to
   build popular PyPI packages patched with the necessary `[external]` metadata.
 - [`pyproject-external`](https://github.com/jaimergp/pyproject-external): Library and CLI to interact with [PEP 725](https://peps.python.org/pep-0725/) `[external]` metadata.

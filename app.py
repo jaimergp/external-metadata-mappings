@@ -15,7 +15,7 @@ HERE = Path(__file__).parent
 SCHEMA_VERSION = "v2"
 DATA = HERE / "data" / SCHEMA_VERSION
 SCHEMAS = HERE / "schemas" / SCHEMA_VERSION
-REGISTRY = Registry.from_path(DATA / "registry.json")
+REGISTRY = Registry()
 
 st.set_page_config(
     page_title="PEP 725/804 registry and mappings browser",

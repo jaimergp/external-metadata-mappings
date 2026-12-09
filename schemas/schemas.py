@@ -16,9 +16,10 @@ SCHEMA_VERSION = 2
 
 HERE = Path(__file__).parent
 OUTPUT_DIR = HERE / f"v{SCHEMA_VERSION}"
-CENTRAL_REGISTRY_FILE = OUTPUT_DIR / "central-registry.schema.json"
 ECOSYSTEMS_FILE = OUTPUT_DIR / "known-ecosystems.schema.json"
+ECOSYSTEMS_FILE_REL = ECOSYSTEMS_FILE.relative_to(HERE / "..")
 MAPPING_SCHEMA_FILE = OUTPUT_DIR / "external-mapping.schema.json"
+MAPPING_SCHEMA_FILE_REL = MAPPING_SCHEMA_FILE.relative_to(HERE / "..")
 
 
 PURLField = Annotated[str, Field(min_length=5, pattern=r"^pkg:.+$")]
@@ -26,59 +27,6 @@ NonEmptyString = Annotated[str, Field(min_length=1)]
 
 
 # region Definitions
-
-
-class Definition(BaseModel):
-    model_config: ConfigDict = ConfigDict(
-        extra="forbid",
-        use_attribute_docstrings=True,
-    )
-
-    id: PURLField
-    "PURL-like identifier."
-    description: str | None = None
-    "Free-form field to add some details about the package. Allows Markdown."
-    provides: PURLField | list[PURLField] | None = None
-    """
-    List of identifiers this entry connects to.
-    Useful to annotate aliases or virtual package implementations.
-    If no `provides` info is added, the entry is considered canonical.
-    MUST NOT be used with `pkg:virtual/` PURLs.
-    """
-    urls: AnyUrl | list[AnyUrl] | dict[NonEmptyString, AnyUrl] | None = None
-    """
-    Hyperlinks to web locations that provide more information about the definition.
-    """
-
-    @property
-    def is_canonical(self):
-        return not self.provides
-
-
-class DefinitionListModel(BaseModel):
-    """Canonical list of accepted `pkg:(virtual|generic)/` packages"""
-
-    model_config: ConfigDict = ConfigDict(
-        extra="forbid",
-        use_attribute_docstrings=True,
-        json_schema_extra={
-            "$schema": "https://json-schema.org/draft/2020-12/schema",
-            "$id": (
-                "https://github.com/jaimergp/external-metadata-mappings/raw/v0/schemas/"
-                f"{CENTRAL_REGISTRY_FILE.name}"
-            ),
-        },
-    )
-
-    schema_: str = Field(default="", alias="$schema")
-    "URL of the definition list schema in use for the document."
-
-    schema_version: int = Field(
-        SCHEMA_VERSION, ge=SCHEMA_VERSION, lt=SCHEMA_VERSION + 1
-    )
-
-    definitions: list[Definition]
-    "List of PURL definitions currently recognized."
 
 
 class VersionRanges(BaseModel):
@@ -257,8 +205,8 @@ class Ecosystems(BaseModel):
         json_schema_extra={
             "$schema": "https://json-schema.org/draft/2020-12/schema",
             "$id": (
-                "https://github.com/jaimergp/external-metadata-mappings/raw/v0/schemas/"
-                f"{ECOSYSTEMS_FILE.name}"
+                "https://github.com/jaimergp/external-metadata-mappings/raw/"
+                f"{ECOSYSTEMS_FILE_REL}"
             ),
         },
     )
@@ -352,8 +300,8 @@ class MappingsModel(BaseModel):
         json_schema_extra={
             "$schema": "https://json-schema.org/draft/2020-12/schema",
             "$id": (
-                "https://github.com/jaimergp/external-metadata-mappings/raw/v0/schemas/"
-                f"{CENTRAL_REGISTRY_FILE.name}"
+                "https://github.com/jaimergp/external-metadata-mappings/raw/main/"
+                f"{MAPPING_SCHEMA_FILE_REL}"
             ),
         },
     )
@@ -378,10 +326,6 @@ class MappingsModel(BaseModel):
 
 def main():
     OUTPUT_DIR.mkdir(exist_ok=True)
-    with CENTRAL_REGISTRY_FILE.open(mode="w+") as f:
-        obj = DefinitionListModel.model_json_schema()
-        f.write(json.dumps(obj, indent=2))
-        f.write("\n")
 
     with ECOSYSTEMS_FILE.open(mode="w+") as f:
         obj = Ecosystems.model_json_schema()
