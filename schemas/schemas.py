@@ -64,7 +64,7 @@ class DefinitionListModel(BaseModel):
         json_schema_extra={
             "$schema": "https://json-schema.org/draft/2020-12/schema",
             "$id": (
-                "https://github.com/python/peps/blob/main/peps/pep-0XXX/"
+                "https://github.com/jaimergp/external-metadata-mappings/raw/v0/schemas/"
                 f"{CENTRAL_REGISTRY_FILE.name}"
             ),
         },
@@ -257,7 +257,7 @@ class Ecosystems(BaseModel):
         json_schema_extra={
             "$schema": "https://json-schema.org/draft/2020-12/schema",
             "$id": (
-                "https://github.com/python/peps/blob/main/peps/pep-0XXX/"
+                "https://github.com/jaimergp/external-metadata-mappings/raw/v0/schemas/"
                 f"{ECOSYSTEMS_FILE.name}"
             ),
         },
@@ -352,7 +352,7 @@ class MappingsModel(BaseModel):
         json_schema_extra={
             "$schema": "https://json-schema.org/draft/2020-12/schema",
             "$id": (
-                "https://github.com/python/peps/blob/main/peps/pep-0XXX/"
+                "https://github.com/jaimergp/external-metadata-mappings/raw/v0/schemas/"
                 f"{CENTRAL_REGISTRY_FILE.name}"
             ),
         },
