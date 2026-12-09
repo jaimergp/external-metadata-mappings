@@ -1,5 +1,5 @@
 {
-  "$id": "https://github.com/python/peps/blob/main/peps/pep-0XXX/known-ecosystems.schema.json",
+  "$id": "https://github.com/jaimergp/external-metadata-mappings/raw/v0/schemas/known-ecosystems.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$defs": {
     "EcosystemDetails": {
