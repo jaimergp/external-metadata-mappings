@@ -1,6 +1,9 @@
 # disable autofixing PRs, commenting "pre-commit.ci autofix" on a pull request triggers a autofix
 ci:
   autofix_prs: false
+  # pre-commit.ci runs hooks without network access; this one downloads the registry.
+  # It still runs in the GitHub Actions workflow.
+  skip: [find-missing-or-extra]
 repos:
   # generic verification and formatting
   - repo: https://github.com/pre-commit/pre-commit-hooks
