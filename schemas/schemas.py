@@ -205,7 +205,7 @@ class Ecosystems(BaseModel):
         json_schema_extra={
             "$schema": "https://json-schema.org/draft/2020-12/schema",
             "$id": (
-                "https://github.com/jaimergp/external-metadata-mappings/raw/"
+                "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/main/"
                 f"{ECOSYSTEMS_FILE_REL}"
             ),
         },
@@ -300,7 +300,7 @@ class MappingsModel(BaseModel):
         json_schema_extra={
             "$schema": "https://json-schema.org/draft/2020-12/schema",
             "$id": (
-                "https://github.com/jaimergp/external-metadata-mappings/raw/main/"
+                "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/main/"
                 f"{MAPPING_SCHEMA_FILE_REL}"
             ),
         },

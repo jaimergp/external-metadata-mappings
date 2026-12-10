@@ -1,5 +1,5 @@
 {
-  "$id": "https://github.com/jaimergp/external-metadata-mappings/raw/schemas/v2/known-ecosystems.schema.json",
+  "$id": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/main/schemas/v2/known-ecosystems.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$defs": {
     "EcosystemDetails": {
