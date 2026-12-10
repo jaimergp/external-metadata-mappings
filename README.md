@@ -1,12 +1,12 @@
 # Mappings for external metadata
 
-This repository prototypes schemas for [PEP-804](https://peps.python.org/pep-0725/) downstream mappings.
+This repository prototypes schemas for [PEP-804](https://peps.python.org/pep-0804/) downstream mappings.
 
 A Streamlit app to navigate the examples is published at https://external-metadata-mappings.streamlit.app.
 
 ## Overview of contents
 
-There are two schemas, all built from `schemas/schemas.py` and stored as JSON schemas in `schemas/v2/`:
+There are two schemas, both built from `schemas/schemas.py` and stored as JSON schemas in `schemas/v2/`:
 
 - `known-ecosystems.schema.json`: Defines the list of ecosystems that are known to provide a mapping (located at the given URL), as well as their package manager names. An example is given in `data/v2/known-ecosystems.json`.
 - `external-mapping.schema.json`: Defines how the mappings that provide package names for canonical identifiers would look like. These are designed to be hosted by the target ecosystems (e.g. Linux distributions, Homebrew, Winget, conda-forge, etc). Concrete examples can be found under the `data/v2/*.mapping.json` files.
@@ -42,7 +42,7 @@ The `scripts/` folder hosts custom linting logic used in the `pre-commit` config
 
 ## Contributing
 
-- Run `pixi run pre-commit run --all-files` before submitting a PR.
+- Run `pixi run prek run --all-files` before submitting a PR.
 - Regenerate the schemas with `pixi run schemas` if necessary.
 - The Streamlit app can be run locally with `pixi run app`.
 
