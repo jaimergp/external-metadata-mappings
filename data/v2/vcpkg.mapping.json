@@ -269,7 +269,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cpp",
       "description": "Not available",
       "specs": []
     },
@@ -300,7 +300,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cxx",
+      "id": "pkg:virtual/compiler/obj-cpp",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}

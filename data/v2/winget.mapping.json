@@ -223,7 +223,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cpp",
       "description": "MSVC Compilers",
       "specs": "Microsoft.VisualStudio.2022.Community",
       "urls": {
@@ -257,7 +257,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cxx",
+      "id": "pkg:virtual/compiler/obj-cpp",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}

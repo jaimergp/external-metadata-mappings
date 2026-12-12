@@ -214,7 +214,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cpp",
       "description": "Microsoft Visual Studio 2022 Build Tools",
       "specs": "visualstudio2022buildtools",
       "urls": {
@@ -245,7 +245,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cxx",
+      "id": "pkg:virtual/compiler/obj-cpp",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}

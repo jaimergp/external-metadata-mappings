@@ -300,7 +300,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cpp",
       "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, and Go, as well as libraries for these languages.",
       "specs": "gcc",
       "urls": {
@@ -308,7 +308,7 @@
       }
     },
     {
-      "id": "pkg:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cpp",
       "description": "Intel oneAPI Compilers. Includes: icx, icpx, ifx, and ifort. Releases before 2024.0 include icc/icpc LICENSE INFORMATION: By downloading and using this software, you agree to the terms and conditions of the software license agreements at https://intel.ly/393CijO.",
       "specs": "intel-oneapi-compilers",
       "urls": {
@@ -366,7 +366,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cxx",
+      "id": "pkg:virtual/compiler/obj-cpp",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}
