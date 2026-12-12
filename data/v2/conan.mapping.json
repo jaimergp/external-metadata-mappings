@@ -1,11 +1,11 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/main/schemas/external-mapping.schema.json",
-  "schema_version": 1,
+  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/v2/external-mapping.schema.json",
+  "schema_version": 2,
   "name": "Conan",
   "description": "Mapping for the Conan ecosystem",
   "mappings": [
     {
-      "id": "dep:generic/arrow",
+      "id": "pkg:generic/arrow",
       "description": "Apache Arrow is a cross-language development platform for in-memory data",
       "specs": "arrow/[*]",
       "urls": {
@@ -13,12 +13,12 @@
       }
     },
     {
-      "id": "dep:generic/clang",
+      "id": "pkg:generic/clang",
       "description": "clang is an open-source JPEG 2000 codec written in C language",
       "specs": []
     },
     {
-      "id": "dep:generic/cmake",
+      "id": "pkg:generic/cmake",
       "description": "CMake, the cross-platform, open-source build system.",
       "specs": "cmake/[*]",
       "urls": {
@@ -26,7 +26,7 @@
       }
     },
     {
-      "id": "dep:generic/freetype",
+      "id": "pkg:generic/freetype",
       "description": "FreeType is a freely available software library to render fonts.",
       "specs": "freetype/[*]",
       "urls": {
@@ -34,13 +34,13 @@
       }
     },
     {
-      "id": "dep:generic/git",
+      "id": "pkg:generic/git",
       "description": "",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:generic/gmp",
+      "id": "pkg:generic/gmp",
       "description": "GMP is a free library for arbitrary precision arithmetic, operating on signed integers, rational numbers, and floating-point numbers.",
       "specs": "gmp/[*]",
       "urls": {
@@ -48,7 +48,7 @@
       }
     },
     {
-      "id": "dep:generic/lcms2",
+      "id": "pkg:generic/lcms2",
       "description": "A free, open source, CMM engine.",
       "specs": "lcms/[*]",
       "urls": {
@@ -56,7 +56,7 @@
       }
     },
     {
-      "id": "dep:generic/libavif",
+      "id": "pkg:generic/libavif",
       "description": "Library for encoding and decoding .avif files",
       "specs": "libavif/[*]",
       "urls": {
@@ -64,7 +64,7 @@
       }
     },
     {
-      "id": "dep:generic/libffi",
+      "id": "pkg:generic/libffi",
       "description": "A portable, high level programming interface to various calling conventions",
       "specs": "libffi/[*]",
       "urls": {
@@ -72,12 +72,12 @@
       }
     },
     {
-      "id": "dep:generic/libimagequant",
+      "id": "pkg:generic/libimagequant",
       "description": "Not available",
       "specs": []
     },
     {
-      "id": "dep:generic/libjpeg",
+      "id": "pkg:generic/libjpeg",
       "description": "Libjpeg is a widely used C library for reading and writing JPEG image files",
       "specs": "libjpeg/[*]",
       "urls": {
@@ -85,7 +85,7 @@
       }
     },
     {
-      "id": "dep:generic/libjpeg",
+      "id": "pkg:generic/libjpeg",
       "description": "SIMD-accelerated libjpeg-compatible JPEG codec library",
       "specs": "libjpeg-turbo/[*]",
       "urls": {
@@ -93,7 +93,7 @@
       }
     },
     {
-      "id": "dep:generic/libpq",
+      "id": "pkg:generic/libpq",
       "description": "The library used by all the standard PostgreSQL tools",
       "specs": "libpq/[*]",
       "urls": {
@@ -101,12 +101,12 @@
       }
     },
     {
-      "id": "dep:generic/libraqm",
+      "id": "pkg:generic/libraqm",
       "description": "Not available",
       "specs": []
     },
     {
-      "id": "dep:generic/libsodium",
+      "id": "pkg:generic/libsodium",
       "description": "A modern and easy-to-use crypto library",
       "specs": "libsodium/[*]",
       "urls": {
@@ -114,7 +114,7 @@
       }
     },
     {
-      "id": "dep:generic/libtiff",
+      "id": "pkg:generic/libtiff",
       "description": "Support for the Tag Image File Format (TIFF)",
       "specs": "libtiff/[*]",
       "urls": {
@@ -122,7 +122,7 @@
       }
     },
     {
-      "id": "dep:generic/libwebp",
+      "id": "pkg:generic/libwebp",
       "description": "Library to encode and decode images in WebP format",
       "specs": "libwebp/[*]",
       "urls": {
@@ -130,12 +130,12 @@
       }
     },
     {
-      "id": "dep:generic/libxcb",
+      "id": "pkg:generic/libxcb",
       "description": "Not available",
       "specs": []
     },
     {
-      "id": "dep:generic/libxml2",
+      "id": "pkg:generic/libxml2",
       "description": "libxml2 is a software library for parsing XML documents",
       "specs": "libxml2/[*]",
       "urls": {
@@ -143,7 +143,7 @@
       }
     },
     {
-      "id": "dep:generic/libxslt",
+      "id": "pkg:generic/libxslt",
       "description": "libxslt is a software library implementing XSLT processor, based on libxml2",
       "specs": "libxslt/[*]",
       "urls": {
@@ -151,7 +151,7 @@
       }
     },
     {
-      "id": "dep:generic/libyaml",
+      "id": "pkg:generic/libyaml",
       "description": "LibYAML is a YAML parser and emitter library",
       "specs": "libyaml/[*]",
       "urls": {
@@ -159,7 +159,7 @@
       }
     },
     {
-      "id": "dep:generic/llvm",
+      "id": "pkg:generic/llvm",
       "description": "A toolkit for the construction of highly optimized compilers,optimizers, and runtime environments.",
       "specs": "llvm-core/[*]",
       "urls": {
@@ -167,7 +167,7 @@
       }
     },
     {
-      "id": "dep:generic/make",
+      "id": "pkg:generic/make",
       "description": "GNU Make is a tool which controls the generation of executables and other non-source files of a program from the program's source files",
       "specs": "make/[*]",
       "urls": {
@@ -175,7 +175,7 @@
       }
     },
     {
-      "id": "dep:generic/ninja",
+      "id": "pkg:generic/ninja",
       "description": "A small build system with a focus on speed",
       "specs": "ninja/[*]",
       "urls": {
@@ -183,7 +183,7 @@
       }
     },
     {
-      "id": "dep:generic/openblas",
+      "id": "pkg:generic/openblas",
       "description": "An optimized BLAS library based on GotoBLAS2 1.13 BSD version",
       "specs": "openblas/[*]",
       "urls": {
@@ -191,7 +191,7 @@
       }
     },
     {
-      "id": "dep:generic/openjpeg",
+      "id": "pkg:generic/openjpeg",
       "description": "OpenJPEG is an open-source JPEG 2000 codec written in C language",
       "specs": "openjpeg/[*]",
       "urls": {
@@ -199,7 +199,7 @@
       }
     },
     {
-      "id": "dep:generic/openssl",
+      "id": "pkg:generic/openssl",
       "description": "A toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols",
       "specs": "openssl/[*]",
       "urls": {
@@ -207,13 +207,13 @@
       }
     },
     {
-      "id": "dep:generic/patch",
+      "id": "pkg:generic/patch",
       "description": "",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:generic/pkg-config",
+      "id": "pkg:generic/pkg-config",
       "description": "Package compiler and linker metadata toolkit.",
       "specs": "pkgconf/[*]",
       "urls": {
@@ -221,7 +221,7 @@
       }
     },
     {
-      "id": "dep:generic/python",
+      "id": "pkg:generic/python",
       "description": "Python is a programming language that lets you work quickly and integrate systems more effectively",
       "specs": "cpython/[*]",
       "urls": {
@@ -229,7 +229,7 @@
       }
     },
     {
-      "id": "dep:generic/tk",
+      "id": "pkg:generic/tk",
       "description": "Tk is a graphical user interface toolkit that takes developing desktop applications to a higher level than conventional approaches.",
       "specs": "tk/[*]",
       "urls": {
@@ -237,7 +237,7 @@
       }
     },
     {
-      "id": "dep:generic/zlib",
+      "id": "pkg:generic/zlib",
       "description": "A Massively Spiffy Yet Delicately Unobtrusive Compression Library (Also Free, Not to Mention Unencumbered by Patents)",
       "specs": "zlib/[*]",
       "urls": {
@@ -245,12 +245,12 @@
       }
     },
     {
-      "id": "dep:github/Reference-LAPACK/lapack",
+      "id": "pkg:github/reference-lapack/lapack",
       "description": "Not available",
       "specs": []
     },
     {
-      "id": "dep:virtual/compiler/c",
+      "id": "pkg:virtual/compiler/c",
       "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...).",
       "specs": "gcc/[*]",
       "urls": {
@@ -258,7 +258,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/c",
+      "id": "pkg:virtual/compiler/c",
       "description": "This package provides a MinGW-w64 environment with a GCC toolchain for cross-compilation of native Windows binaries from Linux.",
       "specs": "mingw-w64/[*]",
       "urls": {
@@ -266,19 +266,19 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/c-sharp",
+      "id": "pkg:virtual/compiler/c-sharp",
       "description": "Compiler for the C# language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/cuda",
+      "id": "pkg:virtual/compiler/cuda",
       "description": "Compiler for the CUDA language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cxx",
       "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...).",
       "specs": "gcc/[*]",
       "urls": {
@@ -286,7 +286,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/cxx",
+      "id": "pkg:virtual/compiler/cxx",
       "description": "This package provides a MinGW-w64 environment with a GCC toolchain for cross-compilation of native Windows binaries from Linux.",
       "specs": "mingw-w64/[*]",
       "urls": {
@@ -294,7 +294,7 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/fortran",
+      "id": "pkg:virtual/compiler/fortran",
       "description": "The Fortran compiler front end and run-time libraries for GCC",
       "specs": "gfortran/[*]",
       "urls": {
@@ -302,60 +302,60 @@
       }
     },
     {
-      "id": "dep:virtual/compiler/go",
+      "id": "pkg:virtual/compiler/go",
       "description": "Compiler for the Go language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/javascript",
+      "id": "pkg:virtual/compiler/javascript",
       "description": "Compiler for the JavaScript language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/obj-c",
+      "id": "pkg:virtual/compiler/obj-c",
       "description": "Compiler for the Objective C language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/obj-cxx",
+      "id": "pkg:virtual/compiler/obj-cxx",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/ocaml",
+      "id": "pkg:virtual/compiler/ocaml",
       "description": "Compiler for the OCaml language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/rust",
+      "id": "pkg:virtual/compiler/rust",
       "description": "Not available",
       "specs": []
     },
     {
-      "id": "dep:virtual/compiler/swift",
+      "id": "pkg:virtual/compiler/swift",
       "description": "Compiler for the Swift language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/typescript",
+      "id": "pkg:virtual/compiler/typescript",
       "description": "Compiler for the TypeScript language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/compiler/zig",
+      "id": "pkg:virtual/compiler/zig",
       "description": "Compiler for the Zig language",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/interface/blas",
+      "id": "pkg:virtual/interface/blas",
       "description": "An optimized BLAS library based on GotoBLAS2 1.13 BSD version",
       "specs": "openblas/[*]",
       "urls": {
@@ -363,7 +363,7 @@
       }
     },
     {
-      "id": "dep:virtual/interface/lapack",
+      "id": "pkg:virtual/interface/lapack",
       "description": "An optimized BLAS library based on GotoBLAS2 1.13 BSD version",
       "specs": "openblas/[*]",
       "urls": {
@@ -371,13 +371,13 @@
       }
     },
     {
-      "id": "dep:virtual/interface/mpi",
+      "id": "pkg:virtual/interface/mpi",
       "description": "Message Passing Interface",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "dep:virtual/interface/openmp",
+      "id": "pkg:virtual/interface/openmp",
       "description": "OpenMP MultiProcessing",
       "specs": [],
       "urls": {}

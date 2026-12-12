@@ -1,5 +1,5 @@
 {
-  "$id": "https://github.com/jaimergp/external-metadata-mappings/raw/v0/schemas/known-ecosystems.schema.json",
+  "$id": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/main/schemas/v2/known-ecosystems.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$defs": {
     "EcosystemDetails": {
@@ -30,9 +30,9 @@
       "type": "string"
     },
     "schema_version": {
-      "default": 1,
-      "exclusiveMaximum": 2,
-      "minimum": 1,
+      "default": 2,
+      "exclusiveMaximum": 3,
+      "minimum": 2,
       "title": "Schema Version",
       "type": "integer"
     },

@@ -1,6 +1,9 @@
 # disable autofixing PRs, commenting "pre-commit.ci autofix" on a pull request triggers a autofix
 ci:
   autofix_prs: false
+  # pre-commit.ci runs hooks without network access; this one downloads the registry.
+  # It still runs in the GitHub Actions workflow.
+  skip: [find-missing-or-extra]
 repos:
   # generic verification and formatting
   - repo: https://github.com/pre-commit/pre-commit-hooks
@@ -28,14 +31,15 @@ repos:
   - repo: https://github.com/python-jsonschema/check-jsonschema
     rev: 0.39.0
     hooks:
+      # One set of hooks per schema version: data/vN/ is checked against schemas/vN/
       - id: check-jsonschema
-        name: Check JSON Schema (Registry)
-        args: [--verbose, --schemafile, schemas/central-registry.schema.json]
-        files: ^data/registry\.json$
+        name: Check JSON Schema (Mappings v2)
+        args: [--verbose, --schemafile, schemas/v2/external-mapping.schema.json]
+        files: ^data/v2/.*\.mapping\.json$
       - id: check-jsonschema
-        name: Check JSON Schema (Mappings)
-        args: [--verbose, --schemafile, schemas/external-mapping.schema.json]
-        files: ^data/.*\.mapping\.json$
+        name: Check JSON Schema (Known ecosystems v2)
+        args: [--verbose, --schemafile, schemas/v2/known-ecosystems.schema.json]
+        files: ^data/v2/known-ecosystems\.json$
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # Ruff version.
     rev: v0.17.3
@@ -57,8 +61,3 @@ repos:
         language: python
         entry: python scripts/lint-mapping-entries.py
         files: ^data/.*\.mapping\.json$
-      - id: lint-registry
-        name: Lint central registry
-        language: python
-        entry: python scripts/lint-registry.py
-        files: ^data/registry\.json$

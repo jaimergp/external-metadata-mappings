@@ -1,21 +1,45 @@
 import json
 import sys
+from functools import cache
 from pathlib import Path
+from urllib.request import urlretrieve
 
-REGISTRY_PATH = Path(__file__).parent.parent / "data" / "registry.json"
-REGISTRY = json.loads(REGISTRY_PATH.read_text())
-ALL_IDs = {item["id"] for item in REGISTRY["definitions"]}
-CANONICAL_IDs = {
-    # Canonical IDs are those that do not implement any pkg: PURL (pkg:virtual/ are ok)
-    item["id"]
-    for item in REGISTRY["definitions"]
-    if not item.get("provides")
-    or all(item.startswith("dep:virtual/") for item in item.get("provides"))
-}
+#: The registry lives in its own repository. This hook needs network access to fetch it.
+REGISTRY_URL = (
+    "https://raw.githubusercontent.com/jaimergp/external-metadata-registry/main/"
+    "data/v1/registry.json"
+)
+
+
+def _as_list(value: str | list[str] | None) -> list[str]:
+    if not value:
+        return []
+    if isinstance(value, str):
+        return [value]
+    return value
+
+
+@cache
+def canonical_ids() -> set[str]:
+    """
+    Canonical IDs are those that do not implement any pkg: PURL (pkg:virtual/ are ok).
+    """
+    path, _ = urlretrieve(REGISTRY_URL)
+    registry = json.loads(Path(path).read_text())
+    return {
+        definition["id"]
+        for definition in registry["definitions"]
+        if all(
+            provided.startswith("pkg:virtual/")
+            for provided in _as_list(definition.get("provides"))
+        )
+    }
+
 
 exit_code = 0
 
 for path in sorted(sys.argv[1:]):
+    CANONICAL_IDs = canonical_ids()
     with open(path) as f:
         data = json.load(f)
         mapping_ids = {item["id"] for item in data["mappings"]}
