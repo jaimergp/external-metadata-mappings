@@ -1,51 +1,51 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/new-toml/schemas/v2/known-ecosystems.schema.json",
+  "$schema": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/main/schemas/v2/known-ecosystems.schema.json",
   "schema_version": 2,
   "ecosystems": {
     "arch": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/arch.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/arch.mapping.json"
     },
     "chocolatey": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/chocolatey.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/chocolatey.mapping.json"
     },
     "conan": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/conan.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/conan.mapping.json"
     },
     "conda-forge": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/conda-forge.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/conda-forge.mapping.json"
     },
     "fedora": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/fedora.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/fedora.mapping.json"
     },
     "gentoo": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/gentoo.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/gentoo.mapping.json"
     },
     "homebrew": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/homebrew.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/homebrew.mapping.json"
     },
     "nix": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/nix.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/nix.mapping.json"
     },
     "scoop": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/scoop.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/scoop.mapping.json"
     },
     "spack": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/spack.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/spack.mapping.json"
     },
     "ubuntu": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/ubuntu+26.04.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/ubuntu+26.04.mapping.json"
     },
     "ubuntu+24.04": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/ubuntu+24.04.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/ubuntu+24.04.mapping.json"
     },
     "ubuntu+26.04": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/ubuntu+26.04.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/ubuntu+26.04.mapping.json"
     },
     "vcpkg": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/vcpkg.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/vcpkg.mapping.json"
     },
     "winget": {
-      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/new-toml/data/v2/winget.mapping.json"
+      "mapping": "https://raw.githubusercontent.com/jaimergp/external-metadata-mappings/refs/heads/main/datav2/winget.mapping.json"
     }
   }
 }
