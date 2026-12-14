@@ -280,12 +280,6 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cuda",
-      "description": "Compiler for the CUDA language",
-      "specs": [],
-      "urls": {}
-    },
-    {
       "id": "pkg:virtual/compiler/cpp",
       "description": "The GNU Compiler Collection",
       "specs": "sys-devel/gcc[cxx]",
@@ -300,6 +294,12 @@
       "urls": {
         "packages.gentoo.org": "https://packages.gentoo.org/packages/llvm-core/clang"
       }
+    },
+    {
+      "id": "pkg:virtual/compiler/cuda",
+      "description": "Compiler for the CUDA language",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:virtual/compiler/fortran",

@@ -222,14 +222,14 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cuda",
-      "description": "Compiler for the CUDA language",
+      "id": "pkg:virtual/compiler/cpp",
+      "description": "The default compiler for C++",
       "specs": [],
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cpp",
-      "description": "The default compiler for C++",
+      "id": "pkg:virtual/compiler/cuda",
+      "description": "Compiler for the CUDA language",
       "specs": [],
       "urls": {}
     },

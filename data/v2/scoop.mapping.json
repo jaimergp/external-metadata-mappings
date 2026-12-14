@@ -293,12 +293,6 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cuda",
-      "description": "Compiler for the CUDA language",
-      "specs": [],
-      "urls": {}
-    },
-    {
       "id": "pkg:virtual/compiler/cpp",
       "description": "GNU Compiler Collection and binutils",
       "specs": "main/gcc",
@@ -313,6 +307,12 @@
       "urls": {
         "scoop.sh": "https://scoop.sh/#/apps?q=codeblocks-mingw"
       }
+    },
+    {
+      "id": "pkg:virtual/compiler/cuda",
+      "description": "Compiler for the CUDA language",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:virtual/compiler/fortran",

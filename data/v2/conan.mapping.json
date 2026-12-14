@@ -272,12 +272,6 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cuda",
-      "description": "Compiler for the CUDA language",
-      "specs": [],
-      "urls": {}
-    },
-    {
       "id": "pkg:virtual/compiler/cpp",
       "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...).",
       "specs": "gcc/[*]",
@@ -292,6 +286,12 @@
       "urls": {
         "conan.io": "https://conan.io/center/recipes/mingw-w64"
       }
+    },
+    {
+      "id": "pkg:virtual/compiler/cuda",
+      "description": "Compiler for the CUDA language",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:virtual/compiler/fortran",

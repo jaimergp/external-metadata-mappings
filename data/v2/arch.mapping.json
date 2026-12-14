@@ -283,18 +283,18 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cuda",
-      "description": "Compiler for the CUDA language",
-      "specs": [],
-      "urls": {}
-    },
-    {
       "id": "pkg:virtual/compiler/cpp",
       "description": "GNU C++ Compiler",
       "specs": "gcc",
       "urls": {
         "archlinux.org": "https://archlinux.org/packages/core/x86_64/gcc/"
       }
+    },
+    {
+      "id": "pkg:virtual/compiler/cuda",
+      "description": "Compiler for the CUDA language",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:virtual/compiler/fortran",

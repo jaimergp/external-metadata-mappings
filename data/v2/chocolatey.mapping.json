@@ -208,18 +208,18 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cuda",
-      "description": "Compiler for the CUDA language",
-      "specs": [],
-      "urls": {}
-    },
-    {
       "id": "pkg:virtual/compiler/cpp",
       "description": "Microsoft Visual Studio 2022 Build Tools",
       "specs": "visualstudio2022buildtools",
       "urls": {
         "chocolatey.org": "https://community.chocolatey.org/packages/visualstudio2022buildtools"
       }
+    },
+    {
+      "id": "pkg:virtual/compiler/cuda",
+      "description": "Compiler for the CUDA language",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:virtual/compiler/fortran",

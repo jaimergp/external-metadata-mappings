@@ -217,18 +217,18 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cuda",
-      "description": "Compiler for the CUDA language",
-      "specs": [],
-      "urls": {}
-    },
-    {
       "id": "pkg:virtual/compiler/cpp",
       "description": "MSVC Compilers",
       "specs": "Microsoft.VisualStudio.2022.Community",
       "urls": {
         "winstall.app": "https://winstall.app/apps/Microsoft.VisualStudio.2022.Community"
       }
+    },
+    {
+      "id": "pkg:virtual/compiler/cuda",
+      "description": "Compiler for the CUDA language",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:virtual/compiler/fortran",

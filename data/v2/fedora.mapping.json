@@ -568,12 +568,6 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/cuda",
-      "description": "Compiler for the CUDA language",
-      "specs": [],
-      "urls": {}
-    },
-    {
       "id": "pkg:virtual/compiler/cpp",
       "description": "GNU C++ Compiler",
       "specs": [
@@ -584,6 +578,12 @@
         "packages.fedoraproject.org (gcc)": "https://packages.fedoraproject.org/pkgs/gcc/gcc/",
         "packages.fedoraproject.org (gcc-c++)": "https://packages.fedoraproject.org/pkgs/gcc/gcc-c++/"
       }
+    },
+    {
+      "id": "pkg:virtual/compiler/cuda",
+      "description": "Compiler for the CUDA language",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:virtual/compiler/fortran",
