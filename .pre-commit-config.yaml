@@ -29,7 +29,7 @@ repos:
         name: Codespell
         args: [--write-changes]
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       # One set of hooks per schema version: data/vN/ is checked against schemas/vN/
       - id: check-jsonschema
@@ -42,7 +42,7 @@ repos:
         files: ^data/v2/known-ecosystems\.json$
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # Ruff version.
-    rev: v0.17.3
+    rev: v0.17.6
     hooks:
       # Run the linter.
       - id: ruff
