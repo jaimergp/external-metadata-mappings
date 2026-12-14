@@ -9,8 +9,9 @@ version = "0.2.0"
 streamlit = "*"
 click = ">=8.3.1,<9"  # pyproject-external constraint
 [feature.app.pypi-dependencies]
-# TODO: Temporary, while the `new-toml` branches are reviewed. Remove `branch` before merging.
-pyproject-external = { git = "https://github.com/jaimergp/pyproject-external.git", branch = "new-toml" }
+pyproject-external = ">=0.2,<0.3"
+# Use this for debugging from open PRs
+# pyproject-external = { git = "https://github.com/jaimergp/pyproject-external.git", branch = "BRANCH-NAME" }
 
 [feature.app.tasks]
 app = "python -m streamlit run --server.runOnSave=true app.py"
