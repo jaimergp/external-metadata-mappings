@@ -11,28 +11,17 @@ REGISTRY_URL = (
 )
 
 
-def _as_list(value: str | list[str] | None) -> list[str]:
-    if not value:
-        return []
-    if isinstance(value, str):
-        return [value]
-    return value
-
-
 @cache
 def canonical_ids() -> set[str]:
     """
-    Canonical IDs are those that do not implement any pkg: PURL (pkg:virtual/ are ok).
+    Canonical IDs are those that are not an alias of another PURL (no `alias_of`).
     """
     path, _ = urlretrieve(REGISTRY_URL)
     registry = json.loads(Path(path).read_text())
     return {
         purl
         for purl, definition in registry["definitions"].items()
-        if all(
-            provided.startswith("pkg:virtual/")
-            for provided in _as_list(definition.get("provides"))
-        )
+        if not definition.get("alias_of")
     }
 
 

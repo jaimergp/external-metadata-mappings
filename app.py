@@ -171,6 +171,16 @@ elif purl:
     if purl in REGISTRY:
         st.write(f"### `{purl}`")
         render_description(REGISTRY[purl])
+        render_urls(REGISTRY[purl])
+        if alias_of := REGISTRY.alias_of(purl):
+            st.write("**↪️ Alias of:**")
+            st.button(
+                alias_of,
+                key=f"{purl}-{alias_of}-alias-of",
+                on_click=goto,
+                kwargs={"id": alias_of},
+                icon="🔗",
+            )
         if provides := REGISTRY.provides(purl):
             st.write("**📤 Provides:**")
             for prov in provides:
@@ -181,6 +191,16 @@ elif purl:
                     kwargs={"id": prov},
                     icon="🔗",
                 )
+    if aliases := [other for other in REGISTRY if REGISTRY.alias_of(other) == purl]:
+        st.write("**↩️ Aliases:**")
+        for alias in aliases:
+            st.button(
+                alias,
+                key=f"{purl}-{alias}-alias",
+                on_click=goto,
+                kwargs={"id": alias},
+                icon="🔗",
+            )
     if provided_by := [other for other in REGISTRY if purl in REGISTRY.provides(other)]:
         st.write("**📥 Provided by:**")
         for prov in provided_by:
@@ -246,29 +266,35 @@ elif ecosystem:
 # All identifiers list
 else:
     st.query_params.clear()
+    # One tab per PURL type, starting with these two
     canonical = {"generic": [], "virtual": []}
     for id_ in REGISTRY:
-        if not REGISTRY.provides(id_):
-            kind = "generic" if id_.startswith("pkg:generic/") else "virtual"
-            canonical[kind].append(id_)
+        if REGISTRY.is_canonical(id_):
+            purl_type = id_.removeprefix("pkg:").partition("/")[0]
+            canonical.setdefault(purl_type, []).append(id_)
     count = sum(len(ids) for ids in canonical.values())
     st.write("# Canonical identifiers")
     st.write(
         f"We found {count} canonical definitions. "
         "Non-canonical definitions are listed in the dropdown menu by the sidebar."
     )
-    generic_tab, virtual_tab = st.tabs(
-        [
-            f"Generic ({len(canonical['generic'])})",
-            f"Virtual ({len(canonical['virtual'])})",
-        ]
+    tabs = dict(
+        zip(
+            canonical,
+            st.tabs(
+                [
+                    f"{purl_type.capitalize()} ({len(ids)})"
+                    for purl_type, ids in canonical.items()
+                ]
+            ),
+        )
     )
-    tabs = {"generic": generic_tab, "virtual": virtual_tab}
     for tab, values in canonical.items():
         with tabs[tab]:
             for id_ in values:
                 st.write(f"## `{id_}`")
                 render_description(REGISTRY[id_])
+                render_urls(REGISTRY[id_])
                 st.button(
                     "View details",
                     key=id_,
