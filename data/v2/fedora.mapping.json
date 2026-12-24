@@ -5,6 +5,14 @@
   "description": "Mapping for the Fedora 44 distro",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": "fd-find",
+      "urls": {
+        "packages.fedoraproject.org": "https://packages.fedoraproject.org/pkgs/fd-find/fd-find/"
+      }
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "A toolbox for accelerated data interchange and in-memory processing",
       "specs": {
@@ -35,6 +43,14 @@
         "packages.fedoraproject.org (libarrow-devel)": "https://packages.fedoraproject.org/pkgs/libarrow/libarrow-devel/",
         "packages.fedoraproject.org (libarrow-flight-devel)": "https://packages.fedoraproject.org/pkgs/libarrow/libarrow-flight-devel/",
         "packages.fedoraproject.org (libarrow-flight-libs)": "https://packages.fedoraproject.org/pkgs/libarrow/libarrow-flight-libs/"
+      }
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "catch-devel",
+      "urls": {
+        "packages.fedoraproject.org": "https://packages.fedoraproject.org/pkgs/catch/catch-devel/"
       }
     },
     {
@@ -83,6 +99,14 @@
       "urls": {
         "packages.fedoraproject.org (freetype)": "https://packages.fedoraproject.org/pkgs/freetype/freetype/",
         "packages.fedoraproject.org (freetype-devel)": "https://packages.fedoraproject.org/pkgs/freetype/freetype-devel/"
+      }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": "gh",
+      "urls": {
+        "packages.fedoraproject.org": "https://packages.fedoraproject.org/pkgs/gh/gh/"
       }
     },
     {
@@ -215,6 +239,24 @@
       "urls": {
         "packages.fedoraproject.org (libjpeg-turbo)": "https://packages.fedoraproject.org/pkgs/libjpeg-turbo/libjpeg-turbo/",
         "packages.fedoraproject.org (libjpeg-turbo-devel)": "https://packages.fedoraproject.org/pkgs/libjpeg-turbo/libjpeg-turbo-devel/"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": {
+        "build": [],
+        "host": [
+          "libpng",
+          "libpng-devel"
+        ],
+        "run": [
+          "libpng"
+        ]
+      },
+      "urls": {
+        "packages.fedoraproject.org (libpng)": "https://packages.fedoraproject.org/pkgs/libpng/libpng/",
+        "packages.fedoraproject.org (libpng-devel)": "https://packages.fedoraproject.org/pkgs/libpng/libpng-devel/"
       }
     },
     {
@@ -428,6 +470,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "nodejs",
+      "urls": {
+        "packages.fedoraproject.org": "https://packages.fedoraproject.org/pkgs/nodejs/nodejs/"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "An optimized BLAS library based on GotoBLAS2",
       "specs": {
@@ -531,6 +581,46 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": {
+        "build": [
+          "valgrind"
+        ],
+        "host": [
+          "valgrind-devel"
+        ],
+        "run": [
+          "valgrind"
+        ]
+      },
+      "urls": {
+        "packages.fedoraproject.org (valgrind)": "https://packages.fedoraproject.org/pkgs/valgrind/valgrind/",
+        "packages.fedoraproject.org (valgrind-devel)": "https://packages.fedoraproject.org/pkgs/valgrind/valgrind-devel/"
+      }
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": {
+        "build": [
+          "xz"
+        ],
+        "host": [
+          "xz-libs",
+          "xz-devel"
+        ],
+        "run": [
+          "xz-libs"
+        ]
+      },
+      "urls": {
+        "packages.fedoraproject.org (xz)": "https://packages.fedoraproject.org/pkgs/xz/xz/",
+        "packages.fedoraproject.org (xz-devel)": "https://packages.fedoraproject.org/pkgs/xz/xz-devel/",
+        "packages.fedoraproject.org (xz-libs)": "https://packages.fedoraproject.org/pkgs/xz/xz-libs/"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "The zlib-ng-compat package contains the library that is API and binary compatible with zlib.",
       "specs": {
@@ -546,6 +636,24 @@
       "urls": {
         "packages.fedoraproject.org (zlib-ng-compat)": "https://packages.fedoraproject.org/pkgs/zlib-ng/zlib-ng-compat/",
         "packages.fedoraproject.org (zlib-ng-compat-devel)": "https://packages.fedoraproject.org/pkgs/zlib-ng/zlib-ng-compat-devel/"
+      }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": {
+        "build": [],
+        "host": [
+          "enchant2",
+          "enchant2-devel"
+        ],
+        "run": [
+          "enchant2"
+        ]
+      },
+      "urls": {
+        "packages.fedoraproject.org (enchant2)": "https://packages.fedoraproject.org/pkgs/enchant2/enchant2/",
+        "packages.fedoraproject.org (enchant2-devel)": "https://packages.fedoraproject.org/pkgs/enchant2/enchant2-devel/"
       }
     },
     {
@@ -616,7 +724,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}

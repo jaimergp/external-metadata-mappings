@@ -5,11 +5,27 @@
   "description": "Mapping for the Nix ecosystem",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": "fd",
+      "urls": {
+        "nixos.org": "https://search.nixos.org/packages?show=fd"
+      }
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "Cross-language development platform for in-memory data.",
       "specs": "arrow-cpp",
       "urls": {
         "nixos.org": "https://search.nixos.org/packages?show=arrow-cpp"
+      }
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "catch2_3",
+      "urls": {
+        "nixos.org": "https://search.nixos.org/packages?show=catch2_3"
       }
     },
     {
@@ -34,6 +50,14 @@
       "specs": "freetype",
       "urls": {
         "nixos.org": "https://search.nixos.org/packages?show=freetype"
+      }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": "gh",
+      "urls": {
+        "nixos.org": "https://search.nixos.org/packages?show=gh"
       }
     },
     {
@@ -98,6 +122,14 @@
       "specs": "libjpeg_original",
       "urls": {
         "nixos.org": "https://search.nixos.org/packages?show=libjpeg_original"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": "libpng",
+      "urls": {
+        "nixos.org": "https://search.nixos.org/packages?show=libpng"
       }
     },
     {
@@ -197,6 +229,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "nodejs",
+      "urls": {
+        "nixos.org": "https://search.nixos.org/packages?show=nodejs"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "Basic Linear Algebra Subprograms",
       "specs": "openblas",
@@ -253,11 +293,35 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": "valgrind",
+      "urls": {
+        "nixos.org": "https://search.nixos.org/packages?show=valgrind"
+      }
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": "xz",
+      "urls": {
+        "nixos.org": "https://search.nixos.org/packages?show=xz"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "Lossless data-compression library",
       "specs": "zlib",
       "urls": {
         "nixos.org": "https://search.nixos.org/packages?show=zlib"
+      }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": "enchant",
+      "urls": {
+        "nixos.org": "https://search.nixos.org/packages?show=enchant"
       }
     },
     {
@@ -323,7 +387,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}

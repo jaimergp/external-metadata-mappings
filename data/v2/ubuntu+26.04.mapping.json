@@ -5,6 +5,14 @@
   "description": "Mapping for the Ubuntu 26.04 LTS (Resolute) distro",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": "fd-find",
+      "urls": {
+        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/fd-find"
+      }
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "C++ libraries for Apache Arrow core",
       "specs": {
@@ -43,6 +51,14 @@
       }
     },
     {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "libcatch2-dev",
+      "urls": {
+        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/libcatch2-dev"
+      }
+    },
+    {
       "id": "pkg:generic/clang",
       "description": "C, C++ and Objective-C compiler (LLVM based), clang binary",
       "specs": "clang",
@@ -74,6 +90,14 @@
       "urls": {
         "packages.ubuntu.com (libfreetype-dev)": "https://packages.ubuntu.com/resolute/libfreetype-dev",
         "packages.ubuntu.com (libfreetype6)": "https://packages.ubuntu.com/resolute/libfreetype6"
+      }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": "gh",
+      "urls": {
+        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/gh"
       }
     },
     {
@@ -226,6 +250,24 @@
       "urls": {
         "packages.ubuntu.com (libjpeg62)": "https://packages.ubuntu.com/resolute/libjpeg62",
         "packages.ubuntu.com (libjpeg62-dev)": "https://packages.ubuntu.com/resolute/libjpeg62-dev"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": {
+        "build": [],
+        "host": [
+          "libpng16-16t64",
+          "libpng-dev"
+        ],
+        "run": [
+          "libpng16-16t64"
+        ]
+      },
+      "urls": {
+        "packages.ubuntu.com (libpng-dev)": "https://packages.ubuntu.com/resolute/libpng-dev",
+        "packages.ubuntu.com (libpng16-16t64)": "https://packages.ubuntu.com/resolute/libpng16-16t64"
       }
     },
     {
@@ -411,6 +453,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "nodejs",
+      "urls": {
+        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/nodejs"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "Optimized BLAS (linear algebra) library (meta)",
       "specs": {
@@ -525,6 +575,35 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": "valgrind",
+      "urls": {
+        "packages.ubuntu.com": "https://packages.ubuntu.com/resolute/valgrind"
+      }
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": {
+        "build": [
+          "xz-utils"
+        ],
+        "host": [
+          "liblzma5",
+          "liblzma-dev"
+        ],
+        "run": [
+          "liblzma5"
+        ]
+      },
+      "urls": {
+        "packages.ubuntu.com (liblzma-dev)": "https://packages.ubuntu.com/resolute/liblzma-dev",
+        "packages.ubuntu.com (liblzma5)": "https://packages.ubuntu.com/resolute/liblzma5",
+        "packages.ubuntu.com (xz-utils)": "https://packages.ubuntu.com/resolute/xz-utils"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "Compression library",
       "specs": {
@@ -540,6 +619,24 @@
       "urls": {
         "packages.ubuntu.com (zlib1g)": "https://packages.ubuntu.com/resolute/zlib1g",
         "packages.ubuntu.com (zlib1g-dev)": "https://packages.ubuntu.com/resolute/zlib1g-dev"
+      }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": {
+        "build": [],
+        "host": [
+          "libenchant-2-2",
+          "libenchant-2-dev"
+        ],
+        "run": [
+          "libenchant-2-2"
+        ]
+      },
+      "urls": {
+        "packages.ubuntu.com (libenchant-2-2)": "https://packages.ubuntu.com/resolute/libenchant-2-2",
+        "packages.ubuntu.com (libenchant-2-dev)": "https://packages.ubuntu.com/resolute/libenchant-2-dev"
       }
     },
     {
@@ -615,7 +712,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}
