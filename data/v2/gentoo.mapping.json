@@ -440,7 +440,7 @@
         ],
         "version_ranges": {
           "and": null,
-          "equal": "={name}-{version}*",
+          "equal": null,
           "greater_than": ">{name}-{version}",
           "greater_than_equal": ">={name}-{version}",
           "less_than": "<{name}-{version}",
@@ -480,7 +480,7 @@
         ],
         "version_ranges": {
           "and": null,
-          "equal": "={name}-{version}*",
+          "equal": null,
           "greater_than": ">{name}-{version}",
           "greater_than_equal": ">={name}-{version}",
           "less_than": "<{name}-{version}",

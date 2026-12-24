@@ -532,7 +532,7 @@
         ],
         "version_ranges": {
           "and": null,
-          "equal": "{name}@{version}",
+          "equal": null,
           "greater_than": null,
           "greater_than_equal": "{name}@{version}:",
           "less_than": null,

@@ -7,7 +7,7 @@ from urllib.request import urlretrieve
 #: The registry lives in its own repository. This hook needs network access to fetch it.
 REGISTRY_URL = (
     "https://raw.githubusercontent.com/jaimergp/external-metadata-registry/main/"
-    "data/v1/registry.json"
+    "data/v2/registry.json"
 )
 
 
@@ -27,8 +27,8 @@ def canonical_ids() -> set[str]:
     path, _ = urlretrieve(REGISTRY_URL)
     registry = json.loads(Path(path).read_text())
     return {
-        definition["id"]
-        for definition in registry["definitions"]
+        purl
+        for purl, definition in registry["definitions"].items()
         if all(
             provided.startswith("pkg:virtual/")
             for provided in _as_list(definition.get("provides"))

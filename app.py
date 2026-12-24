@@ -8,7 +8,7 @@ from pathlib import Path
 
 import streamlit as st
 from pyproject_external import Mapping, Registry
-from pyproject_external._registry import MappedSpec, PackageManager
+from pyproject_external._mappings import MappedSpec, PackageManager
 
 HERE = Path(__file__).parent
 #: Schema version of the data browsed by the app
@@ -89,7 +89,7 @@ if not getattr(st.session_state, "initialized", False):
 
 with st.sidebar:
     st.write("# External mappings browser")
-    available_purls = list(REGISTRY.iter_unique_ids())
+    available_purls = list(REGISTRY)
     purl = st.selectbox(
         f"Identifier ({len(available_purls)} available)",
         options=available_purls,
@@ -168,32 +168,25 @@ if purl and ecosystem:
 elif purl:
     st.query_params.clear()
     st.query_params.id = purl
-    provided_by = []
-    for d in REGISTRY.iter_all():
-        if d["id"] == purl:
-            st.write(f"### `{d['id']}`")
-            render_description(d)
-            render_urls(d)
-            if provides := d.get("provides"):
-                if isinstance(provides, str):
-                    provides = [provides]
-                st.write("**📤 Provides:**")
-                for prov in provides:
-                    st.button(
-                        prov,
-                        key=f"{d}-{prov}",
-                        on_click=goto,
-                        kwargs={"id": prov},
-                        icon="🔗",
-                    )
-        if purl in d.get("provides", ()):
-            provided_by.append(d["id"])
-    if provided_by:
+    if purl in REGISTRY:
+        st.write(f"### `{purl}`")
+        render_description(REGISTRY[purl])
+        if provides := REGISTRY.provides(purl):
+            st.write("**📤 Provides:**")
+            for prov in provides:
+                st.button(
+                    prov,
+                    key=f"{purl}-{prov}",
+                    on_click=goto,
+                    kwargs={"id": prov},
+                    icon="🔗",
+                )
+    if provided_by := [other for other in REGISTRY if purl in REGISTRY.provides(other)]:
         st.write("**📥 Provided by:**")
         for prov in provided_by:
             st.button(
                 prov,
-                key=f"{d}-{prov}-by",
+                key=f"{purl}-{prov}-by",
                 on_click=goto,
                 kwargs={"id": prov},
                 icon="🔗",
@@ -207,7 +200,7 @@ elif purl:
         for eco in available_ecos:
             st.button(
                 mapping_for(eco).name,
-                key=f"{d}-{purl}-{eco}",
+                key=f"{purl}-{eco}",
                 on_click=goto,
                 kwargs={"id": purl, "ecosystem": eco},
                 icon="🔗",
@@ -253,20 +246,12 @@ elif ecosystem:
 # All identifiers list
 else:
     st.query_params.clear()
-    canonical, providers = {"generic": [], "virtual": []}, []
-    count = 0
-    for d in REGISTRY.iter_all():
-        if provides := d.get("provides"):
-            if isinstance(provides, str):
-                provides = [provides]
-            if any(item.startswith("pkg:") for item in provides):
-                providers.append(d)
-        elif d["id"].startswith("pkg:generic/"):
-            canonical["generic"].append(d)
-            count += 1
-        else:
-            canonical["virtual"].append(d)
-            count += 1
+    canonical = {"generic": [], "virtual": []}
+    for id_ in REGISTRY:
+        if not REGISTRY.provides(id_):
+            kind = "generic" if id_.startswith("pkg:generic/") else "virtual"
+            canonical[kind].append(id_)
+    count = sum(len(ids) for ids in canonical.values())
     st.write("# Canonical identifiers")
     st.write(
         f"We found {count} canonical definitions. "
@@ -281,14 +266,13 @@ else:
     tabs = {"generic": generic_tab, "virtual": virtual_tab}
     for tab, values in canonical.items():
         with tabs[tab]:
-            for value in values:
-                st.write(f"## `{value['id']}`")
-                render_description(value)
-                render_urls(value)
+            for id_ in values:
+                st.write(f"## `{id_}`")
+                render_description(REGISTRY[id_])
                 st.button(
                     "View details",
-                    key=f"{value['id']}",
+                    key=id_,
                     on_click=goto,
-                    kwargs={"id": value["id"]},
+                    kwargs={"id": id_},
                     icon="➕",
                 )

@@ -414,11 +414,11 @@
         ],
         "version_ranges": {
           "and": " ",
-          "equal": "~{version}",
+          "equal": "={version}",
           "greater_than": ">{version}",
           "greater_than_equal": ">={version}",
           "less_than": "<{version}",
-          "less_than_equal": "<{version}=",
+          "less_than_equal": "<={version}",
           "syntax": [
             "{name}/[{ranges}]"
           ]

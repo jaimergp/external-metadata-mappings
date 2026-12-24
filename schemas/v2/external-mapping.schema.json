@@ -300,7 +300,7 @@
               "type": "null"
             }
           ],
-          "description": "Template used to request a package with a specific version (a literal, not a range).\nSince some package managers require separate arguments, this is a list of strings. The\nfollowing placeholders are defined: `{name}` (name of the package), `{version}` (the\nexact version being requested). Some examples: `[\"{name}=={version}\"]`,\n`[\"{name}\", \"--version={version}\"]`. A value of `None` means that the package manager\ndoes not support version selection, only names.",
+          "description": "Template used to request a package with a specific version, as a fallback for a single `==`\nconstraint when the package manager does not support `equal` version ranges (see\n`VersionRanges.equal`). Since some package managers require separate arguments, this is a\nlist of strings. The following placeholders are defined: `{name}` (name of the package),\n`{version}` (the exact version being requested). Some examples: `[\"{name}=={version}\"]`,\n`[\"{name}\", \"--version={version}\"]`. A value of `None` means that the package manager\ndoes not support version selection, only names.",
           "title": "Exact Version"
         },
         "name_only": {
@@ -412,9 +412,16 @@
           "title": "And"
         },
         "equal": {
-          "description": "A range for fuzzy equality. If defined as a string, it MUST include at least the `{version}`\nplaceholder. If `None`, this operator is not supported and no version constraints will be\napplied.",
-          "title": "Equal",
-          "type": "string"
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "A range for equality, with PEP 440 `==` semantics: an exact match where missing trailing\ncomponents count as zeros (`==2` matches `2`, `2.0` and `2.0.0`, but not `2.1`). If defined\nas a string, it MUST include at least the `{version}` placeholder. If `None`, the package\nmanager cannot express it: a single `==` constraint is then requested with `exact_version`,\nand `==` combined with other constraints is not supported.",
+          "title": "Equal"
         },
         "greater_than": {
           "anyOf": [

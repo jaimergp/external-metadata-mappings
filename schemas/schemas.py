@@ -57,11 +57,13 @@ class VersionRanges(BaseModel):
     the version constraints in a single string. If set to `None`, the constraints will not be
     joined, but appended as different arguments to the command.
     """
-    equal: str
+    equal: str | None
     """
-    A range for fuzzy equality. If defined as a string, it MUST include at least the `{version}`
-    placeholder. If `None`, this operator is not supported and no version constraints will be
-    applied.
+    A range for equality, with PEP 440 `==` semantics: an exact match where missing trailing
+    components count as zeros (`==2` matches `2`, `2.0` and `2.0.0`, but not `2.1`). If defined
+    as a string, it MUST include at least the `{version}` placeholder. If `None`, the package
+    manager cannot express it: a single `==` constraint is then requested with `exact_version`,
+    and `==` combined with other constraints is not supported.
     """
     greater_than_equal: str | None
     """
@@ -107,10 +109,11 @@ class SpecifierSyntax(BaseModel):
     """
     exact_version: list[NonEmptyString] | None
     """
-    Template used to request a package with a specific version (a literal, not a range).
-    Since some package managers require separate arguments, this is a list of strings. The
-    following placeholders are defined: `{name}` (name of the package), `{version}` (the
-    exact version being requested). Some examples: `["{name}=={version}"]`,
+    Template used to request a package with a specific version, as a fallback for a single `==`
+    constraint when the package manager does not support `equal` version ranges (see
+    `VersionRanges.equal`). Since some package managers require separate arguments, this is a
+    list of strings. The following placeholders are defined: `{name}` (name of the package),
+    `{version}` (the exact version being requested). Some examples: `["{name}=={version}"]`,
     `["{name}", "--version={version}"]`. A value of `None` means that the package manager
     does not support version selection, only names.
     """
