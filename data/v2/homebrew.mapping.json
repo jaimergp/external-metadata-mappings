@@ -5,11 +5,27 @@
   "description": "Mapping for the Homebrew ecosystem",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": "fd",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/fd"
+      }
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "C++ libraries for Apache Arrow core",
       "specs": "apache-arrow",
       "urls": {
         "brew.sh": "https://formulae.brew.sh/formula/apache-arrow"
+      }
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "catch2",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/catch2"
       }
     },
     {
@@ -31,6 +47,14 @@
       "specs": "freetype",
       "urls": {
         "brew.sh": "https://formulae.brew.sh/formula/freetype"
+      }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": "gh",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/gh"
       }
     },
     {
@@ -95,6 +119,14 @@
       "specs": "jpeg-turbo",
       "urls": {
         "brew.sh": "https://formulae.brew.sh/formula/jpeg-turbo"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": "libpng",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/libpng"
       }
     },
     {
@@ -191,6 +223,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "node",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/node"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "",
       "specs": []
@@ -244,6 +284,22 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": "valgrind",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/valgrind"
+      }
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": "xz",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/xz"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "General-purpose lossless data-compression library, from zlib.net",
       "specs": "zlib",
@@ -257,6 +313,14 @@
       "specs": "zlib-ng",
       "urls": {
         "brew.sh": "https://formulae.brew.sh/formula/zlib-ng"
+      }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": "enchant",
+      "urls": {
+        "brew.sh": "https://formulae.brew.sh/formula/enchant"
       }
     },
     {
@@ -319,7 +383,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}

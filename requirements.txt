@@ -1,4 +1,4 @@
-pyproject-external>=0.2,<0.3
+# pyproject-external>=0.3,<0.4
 # Use this for debugging from open PRs
-# pyproject-external @ git+https://github.com/jaimergp/pyproject-external.git@BRANCH-NAME
+pyproject-external @ git+https://github.com/jaimergp/pyproject-external.git@registry-v2
 streamlit

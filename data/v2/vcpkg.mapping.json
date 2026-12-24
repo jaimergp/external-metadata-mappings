@@ -5,11 +5,25 @@
   "description": "Mapping for the vcpkg ecosystem",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": [],
+      "urls": {}
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "Cross-language development platform for in-memory analytics",
       "specs": "arrow",
       "urls": {
         "vcpkg.io": "https://vcpkg.io/en/package/arrow"
+      }
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "catch2",
+      "urls": {
+        "vcpkg.io": "https://vcpkg.io/en/package/catch2"
       }
     },
     {
@@ -29,6 +43,12 @@
       "urls": {
         "vcpkg.io": "https://vcpkg.io/en/package/freetype"
       }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:generic/git",
@@ -87,6 +107,14 @@
       "specs": "libjpeg-turbo",
       "urls": {
         "vcpkg.io": "https://vcpkg.io/en/package/libjpeg-turbo"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": "libpng",
+      "urls": {
+        "vcpkg.io": "https://vcpkg.io/en/package/libpng"
       }
     },
     {
@@ -180,6 +208,12 @@
       "specs": []
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": [],
+      "urls": {}
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "OpenBLAS is an optimized BLAS library based on GotoBLAS2 1.13 BSD version.",
       "specs": "openblas",
@@ -236,12 +270,32 @@
       "specs": []
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": [],
+      "urls": {}
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": "liblzma",
+      "urls": {
+        "vcpkg.io": "https://vcpkg.io/en/package/liblzma"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "A compression library",
       "specs": "zlib",
       "urls": {
         "vcpkg.io": "https://vcpkg.io/en/package/zlib"
       }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:github/reference-lapack/lapack",
@@ -300,7 +354,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}

@@ -5,11 +5,27 @@
   "description": "Mapping for the Arch Linux distro",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": "fd",
+      "urls": {
+        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/fd/"
+      }
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "C++ libraries for Apache Arrow core",
       "specs": "arrow",
       "urls": {
         "archlinux.org": "https://archlinux.org/packages/extra/x86_64/arrow/"
+      }
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "catch2",
+      "urls": {
+        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/catch2/"
       }
     },
     {
@@ -34,6 +50,14 @@
       "specs": "freetype2",
       "urls": {
         "archlinux.org": "https://archlinux.org/packages/extra/x86_64/freetype2/"
+      }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": "github-cli",
+      "urls": {
+        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/github-cli/"
       }
     },
     {
@@ -90,6 +114,14 @@
       "specs": "libjpeg-turbo",
       "urls": {
         "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libjpeg-turbo/"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": "libpng",
+      "urls": {
+        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/libpng/"
       }
     },
     {
@@ -197,6 +229,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "nodejs",
+      "urls": {
+        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/nodejs/"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "An optimized BLAS library based on GotoBLAS2 1.13 BSD",
       "specs": "openblas",
@@ -253,11 +293,35 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": "valgrind",
+      "urls": {
+        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/valgrind/"
+      }
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": "xz",
+      "urls": {
+        "archlinux.org": "https://archlinux.org/packages/core/x86_64/xz/"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "Compression library implementing the deflate compression method found in gzip and PKZIP",
       "specs": "zlib",
       "urls": {
         "archlinux.org": "https://archlinux.org/packages/core/x86_64/zlib/"
+      }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": "enchant",
+      "urls": {
+        "archlinux.org": "https://archlinux.org/packages/extra/x86_64/enchant/"
       }
     },
     {
@@ -323,7 +387,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}

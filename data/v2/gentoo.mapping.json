@@ -5,11 +5,27 @@
   "description": "Mapping for Gentoo Linux",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": "sys-apps/fd",
+      "urls": {
+        "packages.gentoo.org": "https://packages.gentoo.org/packages/sys-apps/fd"
+      }
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "A cross-language development platform for in-memory data",
       "specs": "dev-libs/apache-arrow",
       "urls": {
         "packages.gentoo.org": "https://packages.gentoo.org/packages/dev-libs/apache-arrow"
+      }
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "dev-cpp/catch",
+      "urls": {
+        "packages.gentoo.org": "https://packages.gentoo.org/packages/dev-cpp/catch"
       }
     },
     {
@@ -34,6 +50,14 @@
       "specs": "media-libs/freetype:2",
       "urls": {
         "packages.gentoo.org": "https://packages.gentoo.org/packages/media-libs/freetype"
+      }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": "dev-util/github-cli",
+      "urls": {
+        "packages.gentoo.org": "https://packages.gentoo.org/packages/dev-util/github-cli"
       }
     },
     {
@@ -90,6 +114,14 @@
       "specs": "media-libs/libjpeg-turbo",
       "urls": {
         "packages.gentoo.org": "https://packages.gentoo.org/packages/media-libs/libjpeg-turbo"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": "media-libs/libpng",
+      "urls": {
+        "packages.gentoo.org": "https://packages.gentoo.org/packages/media-libs/libpng"
       }
     },
     {
@@ -186,6 +218,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "net-libs/nodejs",
+      "urls": {
+        "packages.gentoo.org": "https://packages.gentoo.org/packages/net-libs/nodejs"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "Optimized BLAS library based on GotoBLAS2",
       "specs": "sci-libs/openblas",
@@ -242,11 +282,35 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": "dev-debug/valgrind",
+      "urls": {
+        "packages.gentoo.org": "https://packages.gentoo.org/packages/dev-debug/valgrind"
+      }
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": "app-arch/xz-utils",
+      "urls": {
+        "packages.gentoo.org": "https://packages.gentoo.org/packages/app-arch/xz-utils"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "Standard (de)compression library",
       "specs": "sys-libs/zlib",
       "urls": {
         "packages.gentoo.org": "https://packages.gentoo.org/packages/sys-libs/zlib"
+      }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": "app-text/enchant",
+      "urls": {
+        "packages.gentoo.org": "https://packages.gentoo.org/packages/app-text/enchant"
       }
     },
     {
@@ -336,7 +400,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}
@@ -440,7 +504,7 @@
         ],
         "version_ranges": {
           "and": null,
-          "equal": "={name}-{version}*",
+          "equal": null,
           "greater_than": ">{name}-{version}",
           "greater_than_equal": ">={name}-{version}",
           "less_than": "<{name}-{version}",
@@ -480,7 +544,7 @@
         ],
         "version_ranges": {
           "and": null,
-          "equal": "={name}-{version}*",
+          "equal": null,
           "greater_than": ">{name}-{version}",
           "greater_than_equal": ">={name}-{version}",
           "less_than": "<{name}-{version}",

@@ -5,9 +5,23 @@
   "description": "Mapping for the Winget ecosystem",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": "sharkdp.fd",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/sharkdp.fd"
+      }
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "C++ libraries for Apache Arrow core",
       "specs": []
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:generic/clang",
@@ -26,6 +40,14 @@
       "id": "pkg:generic/freetype",
       "description": "A Free, High-Quality, and Portable Font Engine. From freetype.org.",
       "specs": []
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": "GitHub.cli",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/GitHub.cli"
+      }
     },
     {
       "id": "pkg:generic/git",
@@ -75,6 +97,12 @@
       "urls": {
         "winget.run": "https://winget.run/pkg/libjpeg-turbo/libjpeg-turbo.GCC"
       }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:generic/libpq",
@@ -146,6 +174,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "OpenJS.NodeJS",
+      "urls": {
+        "winstall.app": "https://winstall.app/apps/OpenJS.NodeJS"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "",
       "specs": []
@@ -193,9 +229,27 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": [],
+      "urls": {}
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": [],
+      "urls": {}
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "General-purpose lossless data-compression library, from zlib.net",
       "specs": []
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:github/reference-lapack/lapack",
@@ -257,7 +311,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}

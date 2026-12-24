@@ -5,11 +5,27 @@
   "description": "Mapping for the conda-forge ecosystem",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": "fd-find",
+      "urls": {
+        "feedstock": "https://github.com/conda-forge/fd-find-feedstock"
+      }
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "C++ libraries for Apache Arrow",
       "specs": "libarrow-all",
       "urls": {
         "feedstock": "https://github.com/conda-forge/arrow-cpp-feedstock"
+      }
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "catch2",
+      "urls": {
+        "feedstock": "https://github.com/conda-forge/catch2-feedstock"
       }
     },
     {
@@ -55,6 +71,14 @@
       "specs": "freetype-cos7-x86_64",
       "urls": {
         "feedstock": "https://github.com/conda-forge/cdt-builds"
+      }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": "gh",
+      "urls": {
+        "feedstock": "https://github.com/conda-forge/gh-feedstock"
       }
     },
     {
@@ -151,6 +175,14 @@
       "specs": "m2w64-libjpeg-turbo",
       "urls": {
         "feedstock": "https://github.com/conda-forge/msys2-recipes"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": "libpng",
+      "urls": {
+        "feedstock": "https://github.com/conda-forge/libpng-feedstock"
       }
     },
     {
@@ -308,6 +340,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "nodejs",
+      "urls": {
+        "feedstock": "https://github.com/conda-forge/nodejs-feedstock"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "The OpenBLAS implementation for BLAS",
       "specs": "libblas * *_openblas"
@@ -403,6 +443,22 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": "valgrind",
+      "urls": {
+        "feedstock": "https://github.com/conda-forge/valgrind-feedstock"
+      }
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": "xz",
+      "urls": {
+        "feedstock": "https://github.com/conda-forge/xz-feedstock"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "Massively spiffy yet delicately unobtrusive compression library. From zlib.net.",
       "specs": "zlib",
@@ -416,6 +472,14 @@
       "specs": "zlib-ng",
       "urls": {
         "feedstock": "https://github.com/conda-forge/zlib-ng-feedstock"
+      }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": "enchant",
+      "urls": {
+        "feedstock": "https://github.com/conda-forge/enchant-feedstock"
       }
     },
     {
@@ -514,7 +578,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}
@@ -657,7 +721,7 @@
         ],
         "version_ranges": {
           "and": ",",
-          "equal": "={version}",
+          "equal": "=={version}",
           "greater_than": ">{version}",
           "greater_than_equal": ">={version}",
           "less_than": "<{version}",
@@ -700,7 +764,7 @@
         ],
         "version_ranges": {
           "and": ",",
-          "equal": "={version}",
+          "equal": "=={version}",
           "greater_than": ">{version}",
           "greater_than_equal": ">={version}",
           "less_than": "<{version}",
@@ -743,7 +807,7 @@
         ],
         "version_ranges": {
           "and": ",",
-          "equal": "={version}",
+          "equal": "=={version}",
           "greater_than": ">{version}",
           "greater_than_equal": ">={version}",
           "less_than": "<{version}",
@@ -782,7 +846,7 @@
         ],
         "version_ranges": {
           "and": ",",
-          "equal": "={version}",
+          "equal": "=={version}",
           "greater_than": ">{version}",
           "greater_than_equal": ">={version}",
           "less_than": "<{version}",

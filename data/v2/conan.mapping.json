@@ -5,11 +5,25 @@
   "description": "Mapping for the Conan ecosystem",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": [],
+      "urls": {}
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "Apache Arrow is a cross-language development platform for in-memory data",
       "specs": "arrow/[*]",
       "urls": {
         "conan.io": "https://conan.io/center/recipes/arrow"
+      }
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "catch2/[*]",
+      "urls": {
+        "conan.io": "https://conan.io/center/recipes/catch2"
       }
     },
     {
@@ -32,6 +46,12 @@
       "urls": {
         "conan.io": "https://conan.io/center/recipes/freetype"
       }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": [],
+      "urls": {}
     },
     {
       "id": "pkg:generic/git",
@@ -90,6 +110,14 @@
       "specs": "libjpeg-turbo/[*]",
       "urls": {
         "conan.io": "https://conan.io/center/recipes/libjpeg-turbo"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": "libpng/[*]",
+      "urls": {
+        "conan.io": "https://conan.io/center/recipes/libpng"
       }
     },
     {
@@ -183,6 +211,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "nodejs/[*]",
+      "urls": {
+        "conan.io": "https://conan.io/center/recipes/nodejs"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "An optimized BLAS library based on GotoBLAS2 1.13 BSD version",
       "specs": "openblas/[*]",
@@ -237,11 +273,33 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": [],
+      "urls": {}
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": "xz_utils/[*]",
+      "urls": {
+        "conan.io": "https://conan.io/center/recipes/xz_utils"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "A Massively Spiffy Yet Delicately Unobtrusive Compression Library (Also Free, Not to Mention Unencumbered by Patents)",
       "specs": "zlib/[*]",
       "urls": {
         "conan.io": "https://conan.io/center/recipes/zlib"
+      }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": "enchant/[*]",
+      "urls": {
+        "conan.io": "https://conan.io/center/recipes/enchant"
       }
     },
     {
@@ -320,7 +378,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}
@@ -414,11 +472,11 @@
         ],
         "version_ranges": {
           "and": " ",
-          "equal": "~{version}",
+          "equal": "={version}",
           "greater_than": ">{version}",
           "greater_than_equal": ">={version}",
           "less_than": "<{version}",
-          "less_than_equal": "<{version}=",
+          "less_than_equal": "<={version}",
           "syntax": [
             "{name}/[{ranges}]"
           ]

@@ -5,11 +5,27 @@
   "description": "Mapping for the Spack ecosystem",
   "mappings": [
     {
+      "id": "pkg:cargo/fd-find",
+      "description": "fd is a simple, fast and user-friendly alternative to `find`.",
+      "specs": "fd",
+      "urls": {
+        "packages.spack.io": "https://packages.spack.io/package.html?name=fd"
+      }
+    },
+    {
       "id": "pkg:generic/arrow",
       "description": "A cross-language development platform for in-memory data. This package contains the C++ bindings.",
       "specs": "arrow",
       "urls": {
         "packages.spack.io": "https://packages.spack.io/package.html?name=arrow"
+      }
+    },
+    {
+      "id": "pkg:generic/catch2",
+      "description": "Catch2 is a C++ test framework for unit tests, TDD and BDD.",
+      "specs": "catch2",
+      "urls": {
+        "packages.spack.io": "https://packages.spack.io/package.html?name=catch2"
       }
     },
     {
@@ -37,6 +53,14 @@
       "specs": "freetype",
       "urls": {
         "packages.spack.io": "https://packages.spack.io/package.html?name=freetype"
+      }
+    },
+    {
+      "id": "pkg:generic/gh",
+      "description": "GitHub's official command line tool.",
+      "specs": "gh",
+      "urls": {
+        "packages.spack.io": "https://packages.spack.io/package.html?name=gh"
       }
     },
     {
@@ -101,6 +125,14 @@
       "specs": "libjpeg-turbo",
       "urls": {
         "packages.spack.io": "https://packages.spack.io/package.html?name=libjpeg-turbo"
+      }
+    },
+    {
+      "id": "pkg:generic/libpng",
+      "description": "The official PNG reference library.",
+      "specs": "libpng",
+      "urls": {
+        "packages.spack.io": "https://packages.spack.io/package.html?name=libpng"
       }
     },
     {
@@ -200,6 +232,14 @@
       }
     },
     {
+      "id": "pkg:generic/nodejs",
+      "description": "Node.js is a JavaScript runtime built on the V8 engine.",
+      "specs": "node-js",
+      "urls": {
+        "packages.spack.io": "https://packages.spack.io/package.html?name=node-js"
+      }
+    },
+    {
       "id": "pkg:generic/openblas",
       "description": "OpenBLAS: An optimized BLAS library",
       "specs": "openblas",
@@ -264,11 +304,35 @@
       }
     },
     {
+      "id": "pkg:generic/valgrind",
+      "description": "Instrumentation framework for building dynamic analysis tools, including the Memcheck memory error detector.",
+      "specs": "valgrind",
+      "urls": {
+        "packages.spack.io": "https://packages.spack.io/package.html?name=valgrind"
+      }
+    },
+    {
+      "id": "pkg:generic/xz",
+      "description": "XZ Utils, general-purpose data compression software based on the LZMA algorithm.",
+      "specs": "xz",
+      "urls": {
+        "packages.spack.io": "https://packages.spack.io/package.html?name=xz"
+      }
+    },
+    {
       "id": "pkg:generic/zlib",
       "description": "A free, general-purpose, legally unencumbered lossless data-compression library.",
       "specs": "zlib",
       "urls": {
         "packages.spack.io": "https://packages.spack.io/package.html?name=zlib"
+      }
+    },
+    {
+      "id": "pkg:github/abiword/enchant",
+      "description": "Enchant is a spell-checking library that provides a single API on top of several spell-checking backends.",
+      "specs": "enchant",
+      "urls": {
+        "packages.spack.io": "https://packages.spack.io/package.html?name=enchant"
       }
     },
     {
@@ -366,7 +430,7 @@
       "urls": {}
     },
     {
-      "id": "pkg:virtual/compiler/obj-cpp",
+      "id": "pkg:virtual/compiler/obj-c-plus-plus",
       "description": "Compiler for the Objective C++ language",
       "specs": [],
       "urls": {}
@@ -532,7 +596,7 @@
         ],
         "version_ranges": {
           "and": null,
-          "equal": "{name}@{version}",
+          "equal": null,
           "greater_than": null,
           "greater_than_equal": "{name}@{version}:",
           "less_than": null,
