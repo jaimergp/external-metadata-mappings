@@ -363,9 +363,13 @@
     {
       "id": "pkg:virtual/compiler/fortran",
       "description": "GNU Fortran Compiler",
-      "specs": "gcc-fortran",
+      "specs": [
+        "gcc-fortran",
+        "libquadmath"
+      ],
       "urls": {
-        "archlinux.org": "https://archlinux.org/packages/core/x86_64/gcc-fortran/"
+        "archlinux.org (gcc-fortran)": "https://archlinux.org/packages/core/x86_64/gcc-fortran/",
+        "archlinux.org (libquadmath)": "https://archlinux.org/packages/core/x86_64/libquadmath/"
       }
     },
     {
